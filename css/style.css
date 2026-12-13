@@ -77,7 +77,7 @@ left: 132px;
   font-weight: 600;
   letter-spacing: 0%;
   text-transform: Semibold;
-  font-family: 'Work Sans';
+  font-family: "Work Sans";
 }
 
 h1,
@@ -683,7 +683,6 @@ h3,
 }
 
 /* FOREGROUND IMAGE */
-/* FOREGROUND IMAGE */
 
 .promotion > img {
   position: relative;
@@ -1254,8 +1253,6 @@ h3,
   background-position: center;
   background-repeat: no-repeat;
 }
-
-/* TRIUMPH OF ANYTOWN DEALER LOGO */
 
 /* TRIUMPH OF ANYTOWN DEALER LOGO */
 
@@ -5222,7 +5219,7 @@ h3,
     gap: 12px;
   }
 
-  .featured .vehicle-page .vehicle-card:nth-child(n+4) {
+  .featured .vehicle-page .vehicle-card:nth-child(n/**/+4) {
     display: none;
   }
 
@@ -7379,7 +7376,7 @@ h3,
     justify-content: center !important;
   }
 
-  .team .team-group > .team-slide:nth-child(n+3) {
+  .team .team-group > .team-slide:nth-child(n/**/+3) {
     display: none !important;
   }
 
@@ -9229,4 +9226,15 @@ h3,
     object-position: center;
   }
 
+}
+/* OUR STORY AND LOCATIONS UNDERLINE HOVER */
+
+.story-one .text-link,
+.story-two .text-link {
+  transition: border-bottom-color 0.3s ease !important;
+}
+
+.story-one .text-link:hover,
+.story-two .text-link:hover {
+  border-bottom-color: var(--red) !important;
 }

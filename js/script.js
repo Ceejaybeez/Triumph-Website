@@ -2,9 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const menuToggle = document.querySelector(".menu-toggle");
     const navbar = document.querySelector(".navbar");
     const navLinks = document.querySelectorAll(".nav-links a");
-    // ========================================
     // NAVIGATION SELECTED STATE
-    // ========================================
     const homeLink = document.querySelector(".navbar .home-link");
     const navigationItems = document.querySelectorAll(".navbar .nav-links a, .navbar .home-link");
     function selectNavigation(selectedLink) {
@@ -75,11 +73,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 const matches = !searchTerm || searchableText.includes(searchTerm);
                 card.hidden = !matches;
             });
-            // COUNT ONLY ORIGINAL VEHICLES
-            const matchCount = vehicleCards.filter((card) => {
-                const searchableText = card.textContent.toLowerCase();
-                return !searchTerm || searchableText.includes(searchTerm);
-            }).length;
+            // Count only original vehicles, not carousel copies.
+            const matchCount = vehicleCards.filter((card) =>
+                !searchTerm || card.textContent.toLowerCase().includes(searchTerm)
+            ).length;
             let message = document.querySelector("#search-message");
             if (!message && featuredSection) {
                 message = document.createElement("p");
@@ -109,14 +106,11 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     }
-    // ========================================
     // FEATURED VEHICLES CAROUSEL
-    // ========================================
     if (featuredSection) {
         const vehicleTrack = featuredSection.querySelector(".vehicle-grid");
         const vehicleDots = Array.from(featuredSection.querySelectorAll(".carousel-dots .dot"));
         if (vehicleTrack && vehicleDots.length && vehicleCards.length) {
-            const originalVehicles = [...vehicleCards];
             let currentVehicleSlide = 0;
             let vehicleAutoPlay = null;
             let isHovering = false;
@@ -131,9 +125,9 @@ document.addEventListener("DOMContentLoaded", () => {
             for (let i = 0; i < vehicleSlideCount; i++) {
                 const page = document.createElement("div");
                 page.className = "vehicle-page";
-                for (let j = 0; j < originalVehicles.length; j++) {
-                    const vehicleIndex = (i + j) % originalVehicles.length;
-                    const vehicle = originalVehicles[vehicleIndex].cloneNode(true);
+                for (let j = 0; j < vehicleCards.length; j++) {
+                    const vehicleIndex = (i + j) % vehicleCards.length;
+                    const vehicle = vehicleCards[vehicleIndex].cloneNode(true);
                     page.appendChild(vehicle);
                 }
                 vehicleTrack.appendChild(page);
@@ -293,16 +287,11 @@ document.addEventListener("click", (event) => {
     const extraText = reviewCard.querySelector(".review-extra");
     if (!extraText)
         return;
-    /* CHECK CURRENT STATE */
     const isExpanded = button.getAttribute("aria-expanded") === "true";
-    /* SHOW OR HIDE ADDITIONAL TEXT */
     extraText.hidden = isExpanded;
-    /* UPDATE BUTTON STATE */
     button.setAttribute("aria-expanded", String(!isExpanded));
-    /* UPDATE BUTTON TEXT */
     button.textContent =
         isExpanded ? "Read more" : "Read less";
-    /* UPDATE REVIEW CARD CLASS */
     reviewCard.classList.toggle("expanded", !isExpanded);
 });
 /* ==============================
