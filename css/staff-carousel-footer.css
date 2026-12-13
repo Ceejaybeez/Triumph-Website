@@ -1,0 +1,616 @@
+/* =========================
+   TEAM STAFF CAROUSEL
+========================= */
+
+.team-carousel {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+
+  margin: 0;
+  padding: 0 3.6vw;
+
+  text-align: center;
+}
+
+.team-slides {
+  width: 100%;
+  overflow: hidden;
+  padding: 8px 5px;
+}
+
+/* STAFF GROUPS */
+
+.team-group {
+  display: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 2.3vw;
+}
+
+.team-group.active {
+  display: grid;
+  animation: staffSlideIn 0.55s ease both;
+}
+
+/* CAROUSEL TRANSITION */
+
+@keyframes staffSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.team-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
+}
+
+/* STAFF CIRCLES */
+
+.team-slide .avatar {
+  position: relative;
+
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+
+  margin: 0 auto;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  background-color: #d9d9d9;
+  background-image: none;
+
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.team-slide strong {
+  font-family: var(--body-font);
+  font-size: 13px;
+}
+
+.team-slide small {
+  color: #bbb;
+  font-size: 11px;
+}
+
+/* STAFF HOVER ANIMATION */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .team-slide:hover .avatar {
+    transform: scale(1.05);
+    background-color: #eeeeee;
+    box-shadow: 0 5px 15px rgba(0,0,0,.25);
+  }
+}
+
+/* CAROUSEL ARROWS */
+
+.team-carousel .team-arrow {
+  position: absolute;
+
+  top: calc((100% - 43px) / 2);
+  transform: translateY(-50%);
+
+  width: 18px;
+  height: 18px;
+  padding: 0;
+
+  display: grid;
+  place-items: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: #cccccc;
+  color: #555555;
+
+  font-family: var(--body-font);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+
+  cursor: pointer;
+  z-index: 5;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.team-prev {
+  left: 0;
+}
+
+.team-next {
+  right: 0;
+}
+
+/* ARROW HOVER */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .team-carousel .team-arrow:hover {
+    background-color: var(--red);
+    color: #ffffff;
+
+    transform: translateY(-50%) scale(1.2);
+  }
+}
+
+.team-carousel .team-arrow:active {
+  transform: translateY(-50%) scale(0.85);
+}
+
+/* CAROUSEL DOTS */
+
+.team-carousel-dots {
+  width: 100%;
+  margin-top: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0;
+}
+
+.team-dot,
+.team-dot.active {
+  position: relative;
+
+  width: 23px;
+  height: 23px;
+  padding: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: transparent;
+  cursor: pointer;
+}
+
+.team-dot::before {
+  content: "";
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 4px;
+  height: 4px;
+
+  border-radius: 50%;
+  background-color: #606060;
+
+  transform: translate(-50%, -50%);
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* SELECTED DOT - WHITE */
+
+.team-dot.active::before {
+  background-color: #ffffff;
+}
+
+/* DOT HOVER ANIMATION */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .team-dot:hover::before {
+    background-color: #ffffff;
+    transform: translate(-50%, -50%) scale(1.5);
+  }
+}
+
+.team-dot:active::before {
+  transform: translate(-50%, -50%) scale(0.8);
+}
+
+.footer-bottom {
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+  }
+
+  .footer-disclaimer {
+    grid-column: 1 / -1;
+    max-width: 100%;
+    font-size: 11px;
+  }
+
+  .footer-bottom-links {
+    justify-content: flex-start;
+  }
+
+  .footer-bottom-brand {
+    align-items: flex-end;
+  }
+
+  .footer-bottom-brand small {
+    white-space: normal;
+    text-align: right;
+  }
+
+  .footer-bottom-logo {
+    width: 130px;
+  }
+
+.image-symbol {
+  width: 65px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background-color: transparent;
+  background-image: url("../images/icon/pic.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.brand .dealer-logo {
+  display: block !important;
+  width: 58px !important;
+  height: 48px !important;
+  object-fit: contain;
+  flex-shrink: 0;
+  visibility: visible !important;
+  opacity: 1 !important;
+  filter:invert(1)
+}
+
+/* =================================
+   FOOTER - EXACT TARGET LAYOUT
+================================= */
+
+.footer {
+    width: 100%;
+    background: #252525 !important;
+    color: #fff;
+}
+
+.footer-bottom {
+    width: 100%;
+    min-height: 155px;
+    box-sizing: border-box;
+
+    padding: 14px 6.1% 15px !important;
+
+    display: grid !important;
+
+    grid-template-columns: 1fr auto !important;
+
+    grid-template-areas:
+        "brand links"
+        "disclaimer disclaimer" !important;
+
+    align-items: start !important;
+    row-gap: 48px !important;
+}
+
+/* COPYRIGHT + LOGO */
+
+.footer-bottom-brand {
+    grid-area: brand !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+
+    gap: 3px !important;
+    margin: 0 !important;
+    text-align: left !important;
+}
+
+.footer-bottom-brand small {
+    color: #fff !important;
+    font-size: 8px !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    white-space: nowrap;
+}
+
+.footer-bottom-logo {
+    display: block !important;
+    width: 170px !important;
+    height: auto !important;
+    object-fit: contain;
+    margin: 0 !important;
+}
+
+/* PRIVACY + SITE MAP */
+
+.footer-bottom-links {
+    grid-area: links !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+
+    gap: 12px !important;
+    margin: 0 !important;
+
+    font-size: 8px !important;
+    font-weight: 600 !important;
+}
+
+.footer-bottom-links a {
+    color: #fff !important;
+    text-decoration: none !important;
+}
+
+.footer-bottom-links span {
+    color: #c8102e !important;
+}
+
+/* CENTERED DISCLAIMER */
+
+.footer-disclaimer {
+    grid-area: disclaimer !important;
+
+    width: 100% !important;
+    max-width: 680px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    color: #fff !important;
+    font-size: 8px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .footer-bottom {
+        grid-template-columns: 1fr !important;
+
+        grid-template-areas:
+            "brand"
+            "links"
+            "disclaimer" !important;
+
+        justify-items: center !important;
+        padding: 20px !important;
+        row-gap: 22px !important;
+    }
+
+    .footer-bottom-brand {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .footer-bottom-brand small {
+        white-space: normal;
+    }
+
+    .footer-bottom-links {
+        justify-content: center !important;
+    }
+
+    .footer-disclaimer {
+        max-width: 100% !important;
+    }
+}
+/* ==============================
+   STAFF IMAGE PLACEHOLDERS
+============================== */
+
+.team-slide .avatar-label {
+  position: absolute;
+
+  top: 19%;
+  left: 0;
+  width: 100%;
+
+  font-family: var(--body-font);
+  font-size: clamp(10px, 1.05vw, 19px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+
+  text-align: center;
+  color: #888888;
+
+  z-index: 2;
+}
+
+/* PLACEHOLDER ICON */
+
+.team-slide .avatar.placeholder img {
+  position: absolute;
+
+  top: 34%;
+  left: 25%;
+
+  width: 50%;
+  height: 43%;
+
+  margin: 0;
+
+  object-fit: contain;
+  border-radius: 0;
+  display: block;
+}
+
+/* ACTUAL STAFF PHOTOS */
+
+.team-slide .avatar:not(.placeholder) img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+/* BUTTON HOVER ANIMATIONS */
+
+.button,
+.search-form button,
+.event-button,
+.trade-button,
+.menu-toggle,
+.vehicle-info > a,
+.newsletter button,
+.team-arrow,
+.footer-white .socials a,
+.quick-action {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+/* Desktop hover animation */
+@media (hover: hover) and (pointer: fine) {
+
+  .button:hover,
+  .search-form button:hover,
+  .event-button:hover,
+  .trade-button:hover,
+  .menu-toggle:hover,
+  .vehicle-info > a:hover,
+  .newsletter button:hover,
+  .team-arrow:hover,
+  .footer-white .socials a:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+  }
+
+  .quick-action:hover {
+    filter: brightness(1.1);
+  }
+}
+
+/* Button pressing animation */
+.button:active,
+.search-form button:active,
+.event-button:active,
+.trade-button:active,
+.menu-toggle:active,
+.vehicle-info > a:active,
+.newsletter button:active,
+.team-arrow:active,
+.footer-white .socials a:active {
+  transform: scale(0.96);
+  box-shadow: none;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .search-form button,
+  .event-button,
+  .trade-button,
+  .menu-toggle,
+  .vehicle-info > a,
+  .newsletter button,
+  .team-arrow,
+  .footer-white .socials a,
+  .quick-action {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+/* HERO BUTTON DESIGN */
+
+.hero-actions {
+  margin-top: 18px;
+  gap: 14px;
+}
+
+.hero-actions .button {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  min-height: 38px;
+  padding: 10px 20px;
+  border-radius: 2px;
+}
+
+.hero-actions .button-glass {
+  background: rgba(255,255,255,.3);
+  border-color: transparent;
+}
+/* HERO SEARCH BAR */
+
+.search-form {
+  min-height: 38px;
+  padding: 5px 24px;
+  gap: 20px;
+  border-radius: 0;
+}
+
+.search-form input {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: .5px;
+}
+
+.search-form button {
+  display: none;
+}
+
+.search-form > span {
+  font-size: 24px;
+  color: #333;
+}
+/* HERO RESPONSIVE ADJUSTMENTS */
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .hero {
+    min-height: 360px;
+  }
+
+  .hero-content {
+    width: 88%;
+    padding: 65px 0 25px;
+  }
+
+  .hero-content h2 {
+    font-size: 32px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+  }
+
+  .nav-links a {
+    padding-inline: 11px;
+    font-size: 11px;
+  }
+}
+

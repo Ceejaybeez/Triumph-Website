@@ -1,0 +1,328 @@
+/* ========================================
+   MOBILE GOOGLE MAPS AND FEATURED REVIEWS
+   MOBILE ONLY - 600px AND BELOW
+======================================== */
+
+@media (max-width: 600px) {
+
+  /* ========================================
+     GOOGLE MAPS
+  ======================================== */
+
+  .map-section {
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    height: 95vw !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+  }
+
+  .map-section iframe {
+    position: static !important;
+
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    transform: none !important;
+  }
+
+  /* ========================================
+     FEATURED REVIEWS SECTION
+  ======================================== */
+
+  .reviews.section-wrap {
+    width: 100% !important;
+    max-width: none !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 4.5vw 3.5vw 2.5vw !important;
+
+    background: #ffffff !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* FEATURED REVIEWS HEADING */
+
+  .reviews .section-heading {
+    width: 100% !important;
+
+    margin: 0 0 5vw !important;
+    padding: 0 !important;
+
+    text-align: center !important;
+  }
+
+  .reviews .section-heading h2 {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.5vw !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+
+    text-transform: uppercase !important;
+    letter-spacing: 0 !important;
+
+    color: #000000 !important;
+  }
+
+  /* ========================================
+     REVIEW CAROUSEL
+  ======================================== */
+
+  .reviews .review-carousel {
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .reviews .review-viewport {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+    touch-action: pan-y;
+  }
+
+  /* ONE REVIEW PER SLIDE */
+
+  .reviews .review-carousel .review-grid {
+    --visible-reviews: 1 !important;
+    --review-gap: 12px !important;
+
+    display: flex !important;
+    align-items: flex-start !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    gap: var(--review-gap) !important;
+  }
+
+  /* REVIEW CARD */
+
+  .reviews .review-carousel .review-card {
+    flex: 0 0 100% !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+
+    height: auto !important;
+    min-height: 57vw !important;
+
+    margin: 0 !important;
+    padding: 3.5vw 7vw 5vw !important;
+
+    border: none !important;
+    border-radius: 3px !important;
+
+    background: #f2f2f2 !important;
+    box-shadow: none !important;
+
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  /* ========================================
+     REVIEW PROFILE
+  ======================================== */
+
+  .reviews .review-card .review-top {
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 3vw !important;
+
+    margin: 0 0 1.5vw !important;
+    padding: 0 !important;
+  }
+
+  /* PROFILE CIRCLE */
+
+  .reviews .review-card .review-top > :first-child {
+    width: 12vw !important;
+    height: 12vw !important;
+
+    flex-shrink: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 6vw !important;
+    font-weight: 600 !important;
+
+    border-radius: 50% !important;
+  }
+
+  /* REVIEWER NAME */
+
+  .reviews .review-card .review-top strong {
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.8vw !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+
+    color: #151515 !important;
+  }
+
+  /* REVIEW DATE */
+
+  .reviews .review-card .review-profile time {
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 2.8vw !important;
+    font-weight: 400 !important;
+
+    color: #888888 !important;
+  }
+
+  /* GOOGLE ICON */
+
+  .reviews .review-card .review-google {
+    width: 5vw !important;
+    height: 5vw !important;
+
+    margin-left: auto !important;
+
+    object-fit: contain !important;
+  
+  font-size: 5vw !important;
+  line-height: 1;
+}
+
+  /* ========================================
+     REVIEW STARS
+  ======================================== */
+
+  .reviews .review-card .review-stars {
+    font-size: 4.5vw !important;
+    line-height: 1.2 !important;
+
+    margin: 0 0 2.5vw !important;
+
+    letter-spacing: 0.5px !important;
+    color: #fbbc04 !important;
+  }
+
+  /* REVIEW PARAGRAPH */
+
+  .reviews .review-card p {
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.8vw !important;
+    font-weight: 400 !important;
+    line-height: 1.25 !important;
+
+    margin: 0 0 4vw !important;
+
+    letter-spacing: 0 !important;
+    text-align: left !important;
+
+    color: #333333 !important;
+  }
+
+  /* READ MORE */
+
+  .reviews .review-card .review-more {
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.8vw !important;
+    font-weight: 400 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #888888 !important;
+  }
+
+  /* ========================================
+     HIDE REVIEW NAVIGATION ARROWS
+  ======================================== */
+
+  .reviews .review-carousel .review-arrow {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+  }
+
+  /* ========================================
+     MOBILE REVIEW CAROUSEL DOTS
+  ======================================== */
+
+  .reviews .review-tablet-dots {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    gap: 2vw !important;
+
+    margin: 4vw 0 0 !important;
+    padding: 0 !important;
+  }
+
+  .reviews .review-tablet-dots .review-dot {
+    position: relative !important;
+
+    width: 12px !important;
+    height: 12px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: none !important;
+    background: transparent !important;
+
+    cursor: pointer;
+  }
+
+  .reviews .review-tablet-dots .review-dot::before {
+    content: "" !important;
+
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+
+    width: 5px !important;
+    height: 5px !important;
+
+    border-radius: 50% !important;
+
+    background: #cccccc !important;
+
+    transform: translate(-50%, -50%) !important;
+  }
+
+  .reviews .review-tablet-dots .review-dot.selected::before {
+    background: #444444 !important;
+  }
+
+}

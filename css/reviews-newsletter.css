@@ -1,0 +1,346 @@
+/* ==============================
+   REVIEWS
+============================== */
+
+.reviews.section-wrap {
+  width: 100%;
+  max-width: none;
+
+  margin: 0;
+  padding: 2.2vw 6.7% 3.2vw;
+
+  font-family: "Work Sans", sans-serif;
+}
+
+.reviews .section-heading {
+  margin: 0 0 2.5vw;
+  text-align: center;
+}
+
+.reviews .section-heading h2 {
+  margin: 0;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(22px, 2.1vw, 42px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+
+  color: #000;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+
+  align-items: start;
+  gap: 1.4vw;
+}
+
+.review-card {
+  min-width: 0;
+
+  padding: 0.85vw 0.75vw;
+
+  border: none;
+  border-radius: 3px;
+
+  background: #f3f3f3;
+  color: #252525;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* REVIEW PROFILE */
+
+.review-top {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+
+  gap: 0.7vw;
+}
+
+.review-icon {
+  width: clamp(27px, 2.7vw, 54px);
+  height: clamp(27px, 2.7vw, 54px);
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(14px, 1.6vw, 30px);
+  font-weight: 500;
+
+  color: #fff;
+  background: #c21458;
+}
+
+.review-icon.blue {
+  background: #78909c;
+}
+
+.review-icon.yellow {
+  background: #008bc7;
+}
+
+.review-icon.purple {
+  background: #512da8;
+}
+
+.review-icon.red-icon {
+  background: #c21458;
+}
+
+.review-profile {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1px;
+}
+
+.review-top strong {
+  display: block;
+
+  font-size: clamp(9px, 0.85vw, 17px);
+  font-weight: 600;
+  line-height: 1.2;
+
+  color: #151515;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.review-profile time {
+  font-size: clamp(8px, 0.65vw, 13px);
+  font-weight: 400;
+  line-height: 1.2;
+
+  color: #999;
+}
+
+/* GOOGLE ICON */
+
+.review-google {
+  width: clamp(12px, 1.3vw, 25px);
+  height: clamp(12px, 1.3vw, 25px);
+
+  display: block;
+  flex-shrink: 0;
+
+  font-size: clamp(12px, 1.3vw, 25px);
+  line-height: 1;
+}
+
+/* REVIEW STARS */
+
+.review-stars {
+  margin: 4px 0 2px;
+
+  font-size: clamp(12px, 1.15vw, 22px);
+  line-height: 1.2;
+  letter-spacing: 1px;
+
+  color: #fbbc04;
+}
+
+/* REVIEW TEXT */
+
+.review-card p {
+  margin: 0 0 4px;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(10px, 0.88vw, 18px);
+  font-weight: 400;
+  line-height: 1.12;
+
+  color: #444;
+}
+
+.review-extra[hidden] {
+  display: none !important;
+}
+
+.review-extra:not([hidden]) {
+  animation: reviewReveal 0.3s ease both;
+}
+
+/* READ MORE BUTTON */
+
+.review-more {
+  display: inline-block;
+
+  margin: 0;
+  padding: 2px 0;
+
+  border: none;
+  background: transparent;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(10px, 0.85vw, 17px);
+  font-weight: 400;
+
+  color: #888;
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+@keyframes reviewReveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .review-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+  }
+
+  .review-more:hover {
+    color: var(--red);
+    text-decoration: underline;
+  }
+}
+
+.review-more:active {
+  transform: scale(0.96);
+}
+
+/* ==============================
+   NEWSLETTER
+============================== */
+
+.newsletter {
+  position: relative;
+
+  width: 100%;
+  min-height: 15.7vw;
+
+  padding: 3vw 6.7%;
+
+  display: grid;
+  grid-template-columns: 23% minmax(0, 1fr);
+  align-items: center;
+
+  gap: 3vw;
+
+  color: #fff;
+  background: var(--red);
+
+  font-family: "Work Sans", sans-serif;
+}
+
+.newsletter h2 {
+  margin: 0;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(27px, 2.8vw, 54px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: 0;
+}
+
+.newsletter form {
+  width: 100%;
+
+  display: flex;
+  align-items: flex-end;
+
+  gap: 3.7vw;
+}
+
+.newsletter input {
+  width: 100%;
+  min-width: 0;
+
+  padding: 8px 2.3vw;
+
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,.7);
+  border-radius: 0;
+
+  background: transparent;
+  color: #fff;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(16px, 1.8vw, 35px);
+  font-weight: 400;
+}
+
+.newsletter input::placeholder {
+  color: rgba(255,255,255,.95);
+  opacity: 1;
+}
+
+.newsletter button {
+  width: clamp(80px, 8vw, 155px);
+  height: clamp(25px, 2.5vw, 50px);
+
+  padding: 0;
+  flex-shrink: 0;
+
+  border: 1px solid #fff;
+  border-radius: 3px;
+
+  background: #fff;
+  color: #000;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(9px, 0.8vw, 16px);
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .newsletter button:hover {
+    background: #252525;
+    border-color: #252525;
+    color: #fff;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.2);
+  }
+}
+
+.newsletter button:active {
+  transform: scale(0.96);
+}
+
+.form-message {
+  position: absolute;
+
+  left: 29.2%;
+  bottom: 1.5vw;
+
+  margin: 0;
+
+  font-size: 12px;
+  color: #fff;
+}
+

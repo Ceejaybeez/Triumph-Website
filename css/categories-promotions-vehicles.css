@@ -1,0 +1,572 @@
+/* ==============================
+   MOTORCYCLE CATEGORIES
+============================== */
+
+.categories {
+  padding-block: 34px 30px;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.category {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.category img {
+  width: 100%;
+  height: 90px;
+  margin-bottom: 8px;
+  object-fit: contain;
+  transition: transform .25s ease;
+}
+
+.category:hover img {
+  transform: translateY(-5px);
+}
+
+.category strong {
+  font-family: var(--body-font);
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+
+.category small {
+  margin-top: 5px;
+  font-family: var(--body-font);
+  font-size: 10px;
+  font-weight: 400;
+  color: #333333;
+  letter-spacing: 0;
+  line-height: 1.2;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: color 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .category:hover strong,
+  .category:hover small {
+    color: var(--red);
+  }
+}
+
+/* ==============================
+   WIDE PLACEHOLDER BANNER
+============================== */
+
+.wide-placeholder {
+  min-height: 350px;
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  background: #e9e9e9;
+}
+
+.wide-placeholder > div {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: rgba(255,255,255,.85);
+  font-size: clamp(22px, 4vw, 42px);
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.image-symbol {
+  width: 65px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255,255,255,.8);
+  color: #d6d6d6;
+  font-size: 38px;
+}
+
+/* ==============================
+   PROMOTIONS
+============================== */
+
+/* PROMOTIONS */
+
+.promotion {
+  position: relative;
+  min-height: 320px;
+  margin-block: 48px;
+
+  padding-inline: max(32px, 13.8%);
+
+  display: grid;
+  grid-template-columns: minmax(0, 43%) minmax(0, 57%);
+  align-items: center;
+  gap: 0;
+
+  background: transparent;
+}
+
+/* BACKGROUND IMAGE */
+.promotion::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+
+  top: 62px;
+  bottom: 62px;
+  left: 0;
+  right: 0;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+    url("../images/Background/Promotion and Events 1.png");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* TEXT */
+.promotion-copy {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: none;
+  justify-self: start;
+  padding: 30px 35px 30px 0;
+
+  color: #ffffff;
+}
+
+.promotion-copy .eyebrow {
+  display: none;
+}
+/* HEADING */
+.promotion-copy h2 {
+  margin-bottom: 45px;
+
+  font-family: var(--body-font);
+  font-size: clamp(25px, 2.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+
+  color: #ffffff;
+
+  transform: scaleX(0.85);
+  transform-origin: left center;
+  width: 117.65%;
+}
+
+/* LINKS */
+.mini-links {
+  width: 100%;
+  max-width: 85%;
+
+  display: flex;
+  gap: 15px;
+}
+
+.mini-links a {
+  flex: 1;
+
+  padding-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid rgba(255,255,255,.6);
+
+  font-family: var(--body-font);
+  font-size: clamp(11px, 1.05vw, 18px);
+  font-weight: 600;
+  letter-spacing: 0;
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+/* ARROWS */
+.mini-links a::after {
+  content: "";
+  display: inline-block;
+
+  width: 5px;
+  height: 5px;
+
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+
+  transform: rotate(45deg);
+  margin-right: 4px;
+
+  transition: transform 0.25s ease;
+}
+
+/* FOREGROUND IMAGE */
+
+.promotion > img {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.25 / 1;
+
+  justify-self: start;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* QUICK ACTIONS */
+
+.quick-actions {
+    display: flex;
+    width: 100%;
+    height: 160px; /* Restore section height */
+}
+
+.quick-action {
+    flex: 1;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.quick-action.red {
+    background-image: url("../images/Background/bg-red-lines 1.png");
+}
+
+.quick-action.charcoal {
+    background-image: url("../images/Background/bg-black-lines 1.png");
+}
+
+/* ICONS */
+.quick-action span {
+  font-size: 32px;
+  line-height: 1;
+}
+
+/* QUICK ACTIONS HOVER ANIMATION */
+
+.quick-actions {
+  overflow: hidden;
+}
+
+.quick-action {
+  position: relative;
+  cursor: pointer;
+
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .quick-actions .quick-action:hover {
+    filter: brightness(1.15);
+    transform: scale(1.025);
+    box-shadow: 0 0 20px rgba(0,0,0,.15);
+    z-index: 2;
+  }
+}
+
+.quick-actions .quick-action:active {
+  transform: scale(0.98);
+  filter: brightness(0.9);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .quick-actions .quick-action {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* ==============================
+   FEATURED VEHICLES
+============================== */
+
+.featured {
+  padding-block: 42px 25px;
+}
+
+.featured.section-wrap {
+  width: 94%;
+  max-width: 1800px;
+  margin-inline: auto;
+}
+
+.section-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.featured .section-heading {
+  margin-bottom: 35px;
+}
+
+.featured .section-heading h2 {
+  font-family: var(--body-font);
+  font-size: clamp(24px, 2.1vw, 38px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: #000;
+}
+
+/* CAROUSEL CONTAINER */
+
+.vehicle-carousel {
+  width: 100%;
+  overflow: hidden;
+}
+
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+}
+
+.featured .vehicle-grid.carousel-ready {
+  display: flex;
+  width: 100%;
+  gap: 0;
+  transition: transform 0.65s ease;
+  will-change: transform;
+}
+
+.vehicle-page {
+  flex: 0 0 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 0;
+}
+
+/* VEHICLE CARDS */
+
+.vehicle-card {
+  min-width: 0;
+  padding-inline: 10px;
+  padding-bottom: 12px;
+  text-align: center;
+}
+
+.featured .vehicle-card > img {
+  width: 72%;
+  height: auto;
+  aspect-ratio: 1.35 / 1;
+  margin: 0 auto;
+  object-fit: cover;
+  object-position: center;
+  background: #eee;
+  transition: transform 0.3s ease;
+}
+
+/* VEHICLE INFORMATION */
+
+.vehicle-info {
+  padding: 15px 0 0;
+}
+
+.featured .vehicle-info h3 {
+  margin-bottom: 3px;
+  font-family: var(--body-font);
+  font-size: clamp(11px, 0.9vw, 16px);
+  font-weight: 400;
+  line-height: 1.4;
+  color: #151515;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.featured .vehicle-info p {
+  margin-bottom: 2px;
+  font-family: var(--body-font);
+  font-size: clamp(11px, 0.85vw, 15px);
+  font-weight: 400;
+  line-height: 1.4;
+  color: #252525;
+}
+
+.featured .vehicle-info small {
+  display: block;
+  font-family: var(--body-font);
+  font-size: clamp(11px, 0.85vw, 15px);
+  font-weight: 400;
+  line-height: 1.4;
+  color: #252525;
+}
+
+/* VIEW DETAILS BUTTON */
+
+.featured .vehicle-info > a {
+  margin-top: 15px;
+  padding: 4px 12px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  border: 1px solid #777;
+  border-radius: 30px;
+
+  font-family: var(--body-font);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.3;
+  text-transform: none;
+
+  color: #333;
+  background: transparent;
+  cursor: pointer;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* INFORMATION ICON */
+
+.featured .vehicle-info > a::before {
+  content: "i";
+
+  width: 10px;
+  height: 10px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid currentColor;
+  border-radius: 50%;
+
+  font-family: var(--body-font);
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* VEHICLE HOVER ANIMATION */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .featured .vehicle-card:has(.vehicle-info > a:hover) > img {
+  transform: scale(1.04);
+}
+
+  .featured .vehicle-info > a:hover {
+    background-color: var(--red);
+    border-color: var(--red);
+    color: #fff;
+
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+  }
+}
+
+.featured .vehicle-info > a:active {
+  transform: scale(0.95);
+}
+
+/* CAROUSEL DOTS */
+
+.featured .carousel-dots {
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.featured .dot {
+  position: relative;
+
+  width: 24px;
+  height: 24px;
+  padding: 0;
+
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.featured .dot::before {
+  content: "";
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+  background: #c5c5c5;
+
+  transform: translate(-50%, -50%);
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.featured .dot.selected {
+  background: transparent;
+}
+
+.featured .dot.selected::before {
+  background: #444;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .featured .dot:hover::before {
+    background: #777;
+    transform: translate(-50%, -50%) scale(1.4);
+  }
+}
+
+.featured .dot:active::before {
+  transform: translate(-50%, -50%) scale(0.8);
+}
+

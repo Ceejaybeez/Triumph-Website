@@ -1,0 +1,318 @@
+/* ======================================
+   TABLET FOOTER - FIGMA DESIGN ADJUSTMENT
+====================================== */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  /* MAIN FOOTER */
+
+  .footer .footer-main {
+    width: 100%;
+    min-height: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    background: #252525;
+  }
+
+  /* DEALER INFORMATION */
+
+  .footer .footer-dealer {
+    padding: 5.5vw 0 7vw 6.6vw;
+    min-height: 67.5vw;
+  }
+
+  .footer .footer-dealer .brand {
+    font-size: 2.4vw;
+    font-weight: 500;
+    gap: 2.4vw;
+    letter-spacing: 0;
+  }
+
+  .footer .footer-dealer .brand-mark,
+  .footer .footer-dealer .dealer-logo {
+    width: 5.5vw !important;
+    height: 4.8vw !important;
+  }
+
+  /* DEALER ADDRESS */
+
+  .footer .footer-dealer .footer-address {
+    font-size: 2.2vw;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 4.8vw 0 4.2vw;
+  }
+
+  /* PHONE NUMBER */
+
+  .footer .footer-dealer .footer-phone {
+    font-size: 2.7vw;
+    font-weight: 600;
+    gap: 1.5vw;
+  }
+
+.footer .footer-dealer .footer-phone .fa-stack {
+    width: 2.7vw;
+    height: 2.7vw;
+  
+  font-size: 2.7vw;
+  line-height: 1;
+
+  line-height: 2.7vw;
+}
+
+  /* RED DIVIDER */
+
+  .footer .footer-dealer .footer-contact-divider {
+    width: 72%;
+    height: 1px;
+    margin: 5vw 0 6.8vw;
+    background: rgba(237, 0, 53, 0.65);
+  }
+
+  /* MAP & HOURS AND CONTACT US */
+
+  .footer .footer-dealer .footer-links {
+    margin-top: 0;
+    gap: 1vw;
+  }
+
+  .footer .footer-dealer .footer-links a {
+    font-size: 1.8vw;
+    font-weight: 400;
+    gap: 1.8vw;
+  }
+
+.footer .footer-dealer .footer-links i[class*="fa-"] {
+    width: 2vw;
+    height: 2vw;
+  
+  font-size: 2vw;
+  line-height: 1;
+}
+
+  /* SALES AND SERVICE HOURS */
+
+  .footer .hours {
+    padding: 5.5vw 6.6vw 7vw 0;
+    min-width: 0;
+  }
+
+  .footer .hours h3 {
+    font-size: 2.4vw;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 2.2vw;
+  }
+
+  .footer .hours p {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 1.8vw;
+    font-weight: 500;
+    line-height: 1.4;
+
+    margin: 0.3vw 0;
+    color: #fff;
+  }
+
+  .footer .hours p span {
+    min-width: 16vw;
+    font-size: 1.8vw;
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: left;
+    text-transform: uppercase;
+    color: #eee;
+  }
+
+  .footer .hours .service-hours {
+    margin-top: 7.5vw;
+  }
+
+  /* WHITE FOOTER SECTION */
+
+  .footer .footer-white {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: 32% 35% 1fr;
+    align-content: start;
+
+    column-gap: 0;
+    row-gap: 0;
+
+    min-height: 58.7vw;
+    padding: 6vw 5.8% 10vw;
+
+    background: #fff;
+  }
+
+  /* QUICK LINKS, SERVICE DEPT., DEALER INFO */
+
+  .footer .footer-white h3 {
+    font-size: 2.3vw;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 2.7vw;
+    color: var(--red);
+  }
+
+  .footer .footer-white > div:not(.socials) a {
+    font-size: 1.8vw;
+    font-weight: 400;
+    line-height: 1.4;
+    margin-bottom: 0.3vw;
+    color: #444;
+  }
+
+  /* SOCIAL MEDIA DIVIDER */
+
+  .footer .footer-white .socials {
+    grid-column: 1 / -1;
+
+    display: flex;
+    align-items: center;
+    gap: 1.4vw;
+
+    margin: 16vw 0 0;
+    padding: 3.5vw 0.8vw 0;
+
+    border-top: 1px solid #ccc;
+  }
+
+  /* FACEBOOK, YOUTUBE AND INSTAGRAM */
+
+  .footer .footer-white .socials a {
+    width: 6vw;
+    height: 6vw;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+
+    background: var(--red);
+    color: #fff;
+
+    transition:
+      transform 0.25s ease,
+      background 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+
+  .footer .footer-white .socials a svg {
+    width: 62%;
+    height: 62%;
+    display: block;
+  }
+
+.footer .footer-white .socials a i[class*="fa-"] {
+    width: 62%;
+    height: 62%;
+    display: block;
+  }
+
+  /* BOTTOM FOOTER */
+
+  .footer .footer-bottom {
+    width: 100%;
+    min-height: 24vw !important;
+
+    padding: 5.5vw 4.8% 4.5vw !important;
+
+    display: grid !important;
+    grid-template-columns: 1fr auto !important;
+
+    grid-template-areas:
+      "brand links"
+      "disclaimer disclaimer" !important;
+
+    align-items: start;
+    justify-items: stretch !important;
+
+    row-gap: 5.5vw !important;
+    background: #252525;
+  }
+
+  /* COPYRIGHT AND PIXEL MOTION */
+
+  .footer .footer-bottom-brand {
+    grid-area: brand;
+    align-items: flex-start !important;
+    text-align: left !important;
+    gap: 4px;
+  }
+
+  .footer .footer-bottom-brand small {
+    font-size: 1.15vw !important;
+    font-weight: 400 !important;
+    line-height: 1.3;
+  }
+
+  .footer .footer-bottom-logo {
+    width: 18vw !important;
+    height: auto !important;
+  }
+
+  /* PRIVACY AND SITE MAP */
+
+  .footer .footer-bottom-links {
+    grid-area: links;
+    justify-content: flex-end !important;
+
+    font-size: 1.15vw !important;
+    font-weight: 400 !important;
+
+    gap: 1.8vw !important;
+  }
+
+  /* DISCLAIMER */
+
+  .footer .footer-disclaimer {
+    grid-area: disclaimer;
+
+    width: 100%;
+    max-width: 82% !important;
+    margin: 0 auto !important;
+
+    font-size: 1.15vw !important;
+    font-weight: 400 !important;
+    line-height: 1.3;
+
+    text-align: center;
+  }
+
+}
+
+/* TABLET SOCIAL MEDIA HOVER ANIMATION */
+
+@media (min-width: 601px) and (max-width: 900px)
+       and (hover: hover) and (pointer: fine) {
+
+  .footer .footer-white .socials a:hover {
+    background: #252525;
+    color: #fff;
+    transform: translateY(-4px) scale(1.08);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+  }
+
+  .footer .footer-white > div:not(.socials) a:hover {
+    color: var(--red);
+  }
+
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .footer .footer-white .socials a:active {
+    transform: scale(0.92);
+  }
+
+}
+

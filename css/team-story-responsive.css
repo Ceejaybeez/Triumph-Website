@@ -1,0 +1,434 @@
+/* ==============================
+   TEAM AND STORY RESPONSIVE
+============================== */
+
+/* TABLET */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .team {
+    min-height: 220px;
+    grid-template-columns: minmax(0, 35%) minmax(0, 65%);
+    padding: 30px 4%;
+    gap: 0;
+  }
+
+  .team-copy {
+    text-align: left;
+  }
+
+  .team-copy h2 {
+    font-size: 26px;
+  }
+
+  .team-carousel {
+    padding: 0 28px;
+  }
+
+  .team-group {
+    gap: 12px;
+  }
+
+  .team-slide .avatar {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .team-slide .avatar-label {
+    font-size: 10px;
+  }
+
+  .team-carousel .team-arrow {
+    width: 20px;
+    height: 20px;
+  }
+
+  .team-carousel-dots {
+    margin-top: 20px;
+  }
+
+  /* TRIUMPH OF ANYTOWN */
+
+  .story-panel.story-one {
+  min-height: 440px;
+  padding: 40px 5%;
+
+  background-position: center, right center;
+  background-size: 100% 100%, cover;
+}
+
+  .story-one .story-content {
+    width: 65%;
+    max-width: none;
+    padding: 0;
+  }
+
+  .story-one .brand-inverse {
+    font-size: 25px;
+    margin-bottom: 25px;
+  }
+
+  .story-one .story-content h2 {
+    font-size: 27px;
+  }
+
+  .story-one .story-content p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .story-one .text-link {
+    font-size: 16px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .team {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    padding: 30px 18px 20px;
+    gap: 25px;
+  }
+
+  .team-copy {
+    text-align: center;
+  }
+
+  .team-copy h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .team .button-light {
+    min-height: 34px;
+    font-size: 11px;
+  }
+
+  .team-carousel {
+    width: 100%;
+    padding: 0 25px;
+  }
+
+  .team-group {
+    gap: 10px;
+  }
+
+  .team-slide .avatar {
+    width: 100%;
+    max-width: 115px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .team-slide .avatar-label {
+    font-size: clamp(7px, 2vw, 10px);
+  }
+
+  .team-slide strong {
+    font-size: 10px;
+  }
+
+  .team-slide small {
+    font-size: 9px;
+  }
+
+  .team-carousel .team-arrow {
+    top: calc((100% - 35px) / 2);
+    width: 18px;
+    height: 18px;
+    font-size: 14px;
+  }
+
+  .team-carousel-dots {
+    margin-top: 12px;
+  }
+
+  /* TRIUMPH OF ANYTOWN */
+
+  .story-panel.story-one {
+  min-height: 450px;
+  padding: 35px 20px;
+
+  justify-content: center;
+
+  background-position: center, center;
+  background-size: 100% 100%, cover;
+}
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .team-group.active {
+    animation: none;
+  }
+
+  .team-slide .avatar,
+  .team-carousel .team-arrow,
+  .team-dot::before,
+  .team .button-light,
+  .story-one .text-link,
+  .story-one .text-link::after {
+    transition: none !important;
+  }
+
+  .team-carousel .team-arrow {
+    transform: translateY(-50%) !important;
+  }
+
+  .team-slide:hover .avatar,
+  .team .button-light:hover,
+  .story-one .text-link:hover {
+    transform: none !important;
+  }
+}
+/* ==============================
+   THE STORY DEALER LOGO
+============================== */
+
+.story-two .brand-inverse {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 1.3vw;
+  margin: 0 0 2.7vw;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(24px, 2.2vw, 42px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+
+  color: #ffffff;
+}
+
+.story-two .brand-inverse .brand-mark,
+.story-two .brand-inverse .dealer-logo {
+  width: clamp(55px, 4.5vw, 85px) !important;
+  height: clamp(45px, 3.8vw, 72px) !important;
+
+  flex-shrink: 0;
+  object-fit: contain;
+}
+/* ==============================
+   THE STORY TEXT
+============================== */
+
+.story-two .story-content h2 {
+  width: 100%;
+  margin: 0 0 12px;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: none;
+
+  color: #ffffff;
+}
+
+.story-two .story-content p {
+  width: 100%;
+  margin: 0;
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(11px, 0.85vw, 17px);
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0;
+
+  text-align: left;
+  color: #ffffff;
+}
+/* ==============================
+   THE STORY LOCATIONS LINK
+============================== */
+
+.story-two .text-link {
+  width: 35%;
+  min-width: 160px;
+  max-width: 320px;
+
+  margin: 2.2vw 0 0;
+  padding: 0 5px 7px 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid rgba(255,255,255,.7);
+
+  font-family: "Work Sans", sans-serif;
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: none;
+
+  color: #ffffff;
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* LOCATIONS RED ARROW */
+
+.story-two .text-link::after {
+  content: "";
+
+  width: 6px;
+  height: 6px;
+  margin-left: 0;
+
+  border-top: 1px solid var(--red);
+  border-right: 1px solid var(--red);
+
+  transform: rotate(45deg);
+
+  transition: transform 0.25s ease;
+}
+
+/* LOCATIONS HOVER ANIMATION */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .story-two .text-link:hover {
+    color: var(--red);
+    border-bottom-color: var(--red);
+
+    transform: translateY(-3px);
+  }
+
+  .story-two .text-link:hover::after {
+    transform: translateX(4px) rotate(45deg);
+  }
+}
+
+/* LOCATIONS CLICK ANIMATION */
+
+.story-two .text-link:active {
+  transform: scale(0.96);
+}
+/* ==============================
+   THE STORY RESPONSIVE
+============================== */
+
+/* TABLET */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .story-panel.story-two {
+    min-height: 400px;
+    padding: 35px 5%;
+
+    background-position: center, center;
+    background-size: 100% 100%, cover;
+  }
+
+  .story-two .story-content {
+    width: 55%;
+    max-width: none;
+    padding: 0;
+  }
+
+  .story-two .brand-inverse {
+    font-size: 25px;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+
+  .story-two .story-content h2 {
+    font-size: 18px;
+  }
+
+  .story-two .story-content p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .story-two .text-link {
+    margin-top: 22px;
+    font-size: 16px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .story-panel.story-two {
+    min-height: 420px;
+    padding: 35px 20px;
+
+    justify-content: center;
+
+    background-position: center, 65% center;
+    background-size: 100% 100%, cover;
+  }
+
+  .story-two .story-content {
+    width: 100%;
+    max-width: none;
+
+    padding: 20px 15px;
+    margin: 0;
+
+    background: rgba(0,0,0,.35);
+  }
+
+  .story-two .brand-inverse {
+    font-size: 23px;
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+
+  .story-two .brand-inverse .brand-mark,
+  .story-two .brand-inverse .dealer-logo {
+    width: 40px !important;
+    height: 35px !important;
+  }
+
+  .story-two .story-content h2 {
+    font-size: 18px;
+  }
+
+  .story-two .story-content p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .story-two .text-link {
+    width: 50%;
+    margin-top: 20px;
+    font-size: 16px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .story-two .text-link,
+  .story-two .text-link::after {
+    transition: none !important;
+  }
+
+  .story-two .text-link:hover {
+    transform: none !important;
+  }
+}

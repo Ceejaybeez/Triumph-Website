@@ -1,0 +1,619 @@
+/* ========================================
+   MOBILE HEADER ICONS
+======================================== */
+
+.mobile-header-actions {
+  display: none;
+}
+
+/* ========================================
+   MOBILE HEADER AND HERO
+   MOBILE ONLY - 600px AND BELOW
+======================================== */
+
+@media (max-width: 600px) {
+
+  html {
+    scroll-padding-top: 40px;
+  }
+
+  /* HEADER */
+
+  .topbar {
+    position: relative !important;
+    width: 100% !important;
+    height: 40px !important;
+    min-height: 40px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+
+    background: #ffffff !important;
+  }
+
+  .topbar .top-contact {
+    display: none !important;
+  }
+
+  /* DEALER LOGO */
+
+  .topbar .brand {
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 6px !important;
+    margin: 0 !important;
+
+    font-family: "Work Sans", sans-serif;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+
+    color: #252525 !important;
+  }
+
+  .topbar .brand-mark,
+  .topbar .brand .dealer-logo {
+    width: 27px !important;
+    height: 25px !important;
+    object-fit: contain !important;
+  }
+
+  /* HEADER CONTACT ICONS */
+
+  .mobile-header-actions {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex !important;
+    align-items: center;
+    gap: 9px;
+
+    color: #000000;
+  }
+
+  .mobile-header-actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 19px;
+    height: 22px;
+  }
+
+.mobile-header-actions i[class*="fa-"] {
+    width: 19px;
+    height: 19px;
+  
+  font-size: 19px;
+  line-height: 1;
+}
+
+  /* NAVIGATION */
+
+  .navbar {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 100% !important;
+    height: 40px !important;
+    min-height: 40px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+
+    z-index: 40 !important;
+    pointer-events: none;
+  }
+
+  .navbar .home-link {
+    display: none !important;
+  }
+
+  /* HAMBURGER BUTTON */
+
+  .menu-toggle {
+    position: absolute !important;
+    top: 0 !important;
+    left: 10px !important;
+
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px !important;
+    height: 40px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: none !important;
+    background: transparent !important;
+    color: #000000 !important;
+
+    font-size: 27px !important;
+
+    pointer-events: auto;
+  }
+
+  /* MOBILE NAVIGATION MENU */
+
+  .navbar .nav-links {
+    display: none !important;
+
+    position: absolute !important;
+    top: 40px !important;
+    left: 0 !important;
+
+    width: 100% !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: #252525 !important;
+
+    pointer-events: auto;
+  }
+
+  .navbar.menu-visible .nav-links {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .navbar .nav-links a {
+    width: 100%;
+    min-height: 48px !important;
+
+    padding: 12px 20px !important;
+
+    font-size: 13px !important;
+    color: #ffffff !important;
+
+    border-right: none !important;
+    border-bottom: 1px solid #555 !important;
+  }
+
+  /* HERO BACKGROUND */
+
+  .hero {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 88vw !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background-image:
+      linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.35)
+      ),
+      url("../images/Background/Header Pic.png") !important;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* HERO CONTENT */
+
+  .hero .hero-content {
+    position: relative !important;
+
+    width: 90% !important;
+    max-width: none !important;
+
+    padding: 28px 0 40px !important;
+    margin: 0 auto !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    text-align: center !important;
+  }
+
+  /* WELCOME HEADING */
+
+  .hero .hero-content h2 {
+    order: 1;
+
+    width: 95%;
+    max-width: 330px;
+
+    margin: 0 auto 28px !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: clamp(24px, 7vw, 38px) !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    letter-spacing: 0 !important;
+
+    text-transform: none !important;
+    color: #ffffff !important;
+  }
+
+  /* HIDE SUBTITLE */
+
+  .hero .hero-subtitle {
+    display: none !important;
+  }
+
+  /* HERO BUTTONS */
+
+  .hero .hero-actions {
+    order: 2;
+
+    width: 100% !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 12px 6px !important;
+    margin: 0 0 14px !important;
+  }
+
+  .hero .hero-actions .button {
+    width: 100% !important;
+    min-height: 46px !important;
+
+    padding: 10px 5px !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0 !important;
+
+    border: none !important;
+    border-radius: 3px !important;
+
+    color: #ffffff !important;
+  }
+
+  .hero .hero-actions .button-red {
+    background: #ed0035 !important;
+  }
+
+  .hero .hero-actions .button-glass {
+    background: rgba(255,255,255,.30) !important;
+  }
+
+  /* SPECIALS FULL WIDTH */
+
+  .hero .hero-actions .button:last-child {
+    grid-column: 1 / -1 !important;
+  }
+
+  /* SEARCH BAR */
+
+  .hero .search-form {
+    order: 3;
+
+    width: 100% !important;
+    min-height: 46px !important;
+
+    margin: 0 !important;
+    padding: 10px 25px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    gap: 24px !important;
+
+    background: #ffffff !important;
+    border-radius: 0 !important;
+  }
+
+  .hero .search-icon {
+    width: 19px !important;
+    height: 19px !important;
+    color: #333333 !important;
+  
+  font-size: 19px !important;
+  line-height: 1;
+}
+
+  .hero .search-form input {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: .3px !important;
+
+    color: #252525 !important;
+  }
+
+  .hero .search-form button {
+    display: none !important;
+  }
+
+}
+
+/* ========================================
+   EXTRA SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 360px) {
+
+  .topbar .brand {
+    font-size: 11px !important;
+    gap: 4px !important;
+  }
+
+  .topbar .brand-mark,
+  .topbar .brand .dealer-logo {
+    width: 23px !important;
+    height: 21px !important;
+  }
+
+  .mobile-header-actions {
+    right: 8px;
+    gap: 7px;
+  }
+
+.mobile-header-actions i[class*="fa-"] {
+    width: 16px;
+    height: 16px;
+  
+  font-size: 16px;
+  line-height: 1;
+}
+
+  .hero .hero-actions .button {
+    font-size: 10px !important;
+  }
+
+}
+/* ========================================
+   MOBILE HERO PLACEHOLDER,
+   PROMOTIONS AND QUICK ACTIONS
+   MOBILE ONLY - 600px AND BELOW
+======================================== */
+
+@media (max-width: 600px) {
+
+  /* HERO IMAGE PLACEHOLDER */
+
+  .wide-placeholder {
+    width: 100% !important;
+    height: 33vw !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: #e8e8e8 !important;
+  }
+
+  .wide-placeholder > div {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 5vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 7vw !important;
+    font-weight: 300 !important;
+
+    color: #ffffff !important;
+  }
+
+  .wide-placeholder .image-symbol {
+    width: 19vw !important;
+    height: 17vw !important;
+
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* PROMOTIONS AND EVENTS */
+
+  .promotion {
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    height: 75vw !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    overflow: hidden !important;
+  }
+
+ /* PROMOTION BACKGROUND */
+
+.promotion::before {
+  position: absolute !important;
+
+  top: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background-size: cover !important;
+  background-position: left center !important;
+  background-repeat: no-repeat !important;
+}
+
+  /* HIDE FOREGROUND MOTORCYCLE IMAGE */
+
+  .promotion > img {
+    display: none !important;
+  }
+
+  /* PROMOTION TEXT CONTAINER */
+
+  .promotion .promotion-copy {
+    position: relative !important;
+    z-index: 2 !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+    padding: 0 8.5vw !important;
+
+    text-align: left !important;
+  }
+
+  /* HIDE DON'T MISS OUT */
+
+  .promotion .eyebrow {
+    display: none !important;
+  }
+
+  /* PROMOTION HEADING */
+
+  .promotion .promotion-copy h2 {
+    width: 65% !important;
+    max-width: none !important;
+
+    margin: 0 0 5vw !important;
+    padding: 0 !important;
+
+    font-family: "Barlow Condensed", Impact, sans-serif !important;
+    font-size: 8.5vw !important;
+    font-weight: 700 !important;
+    line-height: 1.08 !important;
+    letter-spacing: 0 !important;
+
+    color: #ffffff !important;
+
+    transform: none !important;
+    text-align: left !important;
+  }
+
+  .promotion .promotion-copy h2 br {
+    display: none !important;
+  }
+
+  /* PROMOTIONS AND EVENTS LINKS */
+
+  .promotion .mini-links {
+    width: 75% !important;
+    max-width: none !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    gap: 2.5vw !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .promotion .mini-links a {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    margin: 0 !important;
+    padding: 1vw 0 1.5vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 4.5vw !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+
+    color: #ffffff !important;
+
+    border-bottom: 1px solid rgba(255,255,255,.7) !important;
+  }
+
+  .promotion .mini-links a::after {
+    width: 1.8vw !important;
+    height: 1.8vw !important;
+    margin-right: 1.5vw !important;
+  }
+
+  /* QUICK ACTIONS - STACK VERTICALLY */
+
+  .quick-actions {
+    width: 100% !important;
+    max-width: none !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+
+  /* INDIVIDUAL QUICK ACTION BANNERS */
+
+  .quick-actions .quick-action {
+  font-family: "Work Sans", sans-serif !important;
+  font-size: 5.5vw !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  color: #ffffff !important;
+    width: 100% !important;
+    height: 39vw !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    border-radius: 0 !important;
+  }
+
+  /* TEST RIDE */
+
+  .quick-actions .quick-action.red {
+    background-color: #ed0035 !important;
+  }
+
+  /* PARTS AND ACCESSORIES */
+
+  .quick-actions .quick-action.charcoal {
+    background-color: #252525 !important;
+  }
+
+}

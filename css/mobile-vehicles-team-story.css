@@ -1,0 +1,667 @@
+/* ========================================
+   MOBILE FEATURED VEHICLES AND MEET OUR TEAM
+   MOBILE ONLY - 600px AND BELOW
+======================================== */
+
+@media (max-width: 600px) {
+
+  /* ========================================
+     FEATURED VEHICLES
+  ======================================== */
+
+  .featured.section-wrap {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 8.5vw 0 9vw !important;
+
+    background: #ffffff !important;
+  }
+
+  /* FEATURED VEHICLES HEADING */
+
+  .featured .section-heading {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    width: 100% !important;
+
+    margin: 0 0 4.5vw !important;
+    padding: 0 !important;
+
+    text-align: center !important;
+  }
+
+  .featured .section-heading h2 {
+    display: block !important;
+
+    margin: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.5vw !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+
+    text-transform: uppercase !important;
+    letter-spacing: 0 !important;
+    color: #000000 !important;
+  }
+
+  /* CAROUSEL CONTAINER */
+
+  .featured .vehicle-carousel {
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+  }
+
+  .featured .vehicle-grid.carousel-ready {
+    display: flex !important;
+
+    width: 100% !important;
+    gap: 0 !important;
+  }
+
+  /* ONE MOTORCYCLE PER SLIDE */
+
+  .featured .vehicle-page {
+    flex: 0 0 100% !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+
+    gap: 0 !important;
+  }
+
+  .featured .vehicle-page > .vehicle-card:not(:first-child) {
+    display: none !important;
+  }
+
+  .featured .vehicle-card {
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    text-align: center !important;
+  }
+
+  /* MOTORCYCLE IMAGE */
+
+  .featured .vehicle-card > img {
+    display: block !important;
+
+    width: 83% !important;
+    max-width: none !important;
+
+    height: auto !important;
+    aspect-ratio: 4 / 3 !important;
+
+    margin: 0 auto !important;
+
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  /* VEHICLE INFORMATION */
+
+  .featured .vehicle-info {
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 5vw 5vw 0 !important;
+
+    text-align: center !important;
+  }
+
+  .featured .vehicle-info h3,
+  .featured .vehicle-info p,
+  .featured .vehicle-info small {
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.8vw !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+
+    margin: 0 !important;
+
+    color: #151515 !important;
+    letter-spacing: 0 !important;
+  }
+
+  /* VIEW DETAILS BUTTON */
+
+  .featured .vehicle-info > a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 5vw auto 0 !important;
+    padding: 1.3vw 4vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.2vw !important;
+    font-weight: 400 !important;
+
+    border: 1px solid #777777 !important;
+    border-radius: 30px !important;
+
+    background: #ffffff !important;
+    color: #252525 !important;
+  }
+
+  /* FEATURED CAROUSEL DOTS */
+
+  .featured .carousel-dots {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 3.5vw !important;
+
+    margin: 5vw 0 0 !important;
+    padding: 0 !important;
+  }
+
+  .featured .carousel-dots .dot {
+    width: 6px !important;
+    height: 6px !important;
+
+    min-width: 6px !important;
+    min-height: 6px !important;
+
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 50% !important;
+
+    background: #cccccc !important;
+  }
+
+  .featured .carousel-dots .dot::before {
+    display: none !important;
+  }
+
+  .featured .carousel-dots .dot.selected {
+    background: #444444 !important;
+  }
+
+  /* ========================================
+     MEET OUR TEAM
+  ======================================== */
+
+  .team {
+    width: 100% !important;
+    max-width: none !important;
+
+    height: auto !important;
+    min-height: 98vw !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+
+    margin: 0 !important;
+    padding: 10vw 0 8vw !important;
+
+    gap: 0 !important;
+
+    background: #252525 !important;
+  }
+
+  /* TEAM TEXT CONTAINER */
+
+  .team .team-copy {
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+    padding: 0 8vw !important;
+
+    text-align: left !important;
+  }
+
+  /* MEET OUR TEAM HEADING */
+
+  .team .team-copy h2 {
+    margin: 0 0 3vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 8.5vw !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    color: #ffffff !important;
+
+    text-align: left !important;
+  }
+
+  /* MEET OUR STAFF BUTTON */
+
+  .team .team-copy .button-light {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    height: auto !important;
+    min-height: 11vw !important;
+
+    margin: 0 !important;
+    padding: 2.5vw 5vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.8vw !important;
+    font-weight: 600 !important;
+
+    border: 1px solid #ffffff !important;
+    border-radius: 3px !important;
+
+    background: #ffffff !important;
+    color: #252525 !important;
+  }
+
+  /* TEAM CAROUSEL */
+
+  .team .team-carousel {
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 12vw 0 0 !important;
+    padding: 0 17vw !important;
+  }
+
+  .team .team-slides {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  /* TWO STAFF IMAGES PER GROUP */
+
+  .team .team-group {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    width: 100% !important;
+
+    gap: 5vw !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .team .team-group > .team-slide:nth-child(n/**/+3) {
+    display: none !important;
+  }
+
+  .team .team-slide {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* CIRCULAR STAFF IMAGES */
+
+  .team .team-slide .avatar {
+    width: 100% !important;
+    max-width: none !important;
+
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+
+    margin: 0 auto !important;
+
+    border-radius: 50% !important;
+
+    background-color: #d9d9d9 !important;
+  }
+
+  .team .team-slide .avatar-label {
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 2.5vw !important;
+    font-weight: 500 !important;
+
+    color: #777777 !important;
+  }
+
+  .team .avatar .image-symbol {
+    width: 15vw !important;
+    height: 13vw !important;
+  }
+
+  /* LEFT AND RIGHT ARROWS */
+
+  .team .team-carousel .team-arrow {
+    position: absolute !important;
+    top: 50% !important;
+
+    transform: translateY(-50%) !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 4.5vw !important;
+    height: 4.5vw !important;
+
+    padding: 0 !important;
+
+    font-size: 3vw !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+
+    background: #cccccc !important;
+    color: #252525 !important;
+  }
+
+  .team .team-prev {
+    left: 8vw !important;
+  }
+
+  .team .team-next {
+    right: 8vw !important;
+  }
+
+  /* TEAM CAROUSEL DOTS */
+
+  .team .team-carousel-dots {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 6vw !important;
+
+    margin: 12vw 0 0 !important;
+    padding: 0 !important;
+  }
+
+  .team .team-carousel-dots button,
+  .team .team-carousel-dots .dot {
+    width: 5px !important;
+    height: 5px !important;
+
+    min-width: 5px !important;
+    min-height: 5px !important;
+
+    padding: 0 !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+
+    background: #666666 !important;
+  }
+
+  .team .team-carousel-dots .active,
+  .team .team-carousel-dots .selected,
+  .team .team-carousel-dots [aria-pressed="true"] {
+    background: #dddddd !important;
+  }
+
+}
+/* ========================================
+   MOBILE - TRIUMPH OF ANYTOWN AND THE STORY
+   MOBILE ONLY - 600px AND BELOW
+======================================== */
+
+@media (max-width: 600px) {
+
+  /* ========================================
+     BOTH STORY SECTIONS
+  ======================================== */
+
+  .story-panel.story-one,
+  .story-panel.story-two {
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    height: auto !important;
+    min-height: 165vw !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+    padding: 10vw 3.5vw 11vw !important;
+
+    background-repeat: no-repeat !important;
+    background-size: 100% 100%, cover !important;
+    background-position: center, center !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* REMOVE THE RECTANGULAR TEXT BACKGROUND */
+
+  .story-one .story-content,
+  .story-two .story-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    min-height: 144vw !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    background-color: transparent !important;
+
+    border: none !important;
+    box-shadow: none !important;
+
+    text-align: center !important;
+    color: #ffffff !important;
+  }
+
+  /* ========================================
+     CENTERED DEALER LOGO
+  ======================================== */
+
+  .story-one .brand-inverse,
+  .story-two .brand-inverse {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    margin: 0 0 10vw !important;
+    padding: 0 !important;
+
+    gap: 3vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.5vw !important;
+    font-weight: 400 !important;
+
+    color: #ffffff !important;
+    text-align: center !important;
+  }
+
+  .story-one .brand-inverse .brand-mark,
+  .story-one .brand-inverse .dealer-logo,
+  .story-two .brand-inverse .brand-mark,
+  .story-two .brand-inverse .dealer-logo {
+    width: 11vw !important;
+    height: 10vw !important;
+
+    object-fit: contain !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* ========================================
+     STORY HEADINGS
+  ======================================== */
+
+  .story-one .story-content h2,
+  .story-two .story-content h2 {
+    width: 100% !important;
+
+    margin: 0 0 5vw !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 7vw !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+
+    text-align: center !important;
+    letter-spacing: 0 !important;
+    color: #ffffff !important;
+  }
+
+  .story-one .story-content h2 {
+    text-transform: uppercase !important;
+  }
+
+  .story-two .story-content h2 {
+    text-transform: none !important;
+  }
+
+  /* ========================================
+     STORY PARAGRAPHS
+  ======================================== */
+
+  .story-one .story-content p,
+  .story-two .story-content p {
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.8vw !important;
+    font-weight: 400 !important;
+    line-height: 1.48 !important;
+
+    letter-spacing: 0 !important;
+    text-align: center !important;
+    color: #ffffff !important;
+
+    display: block !important;
+    overflow: visible !important;
+    -webkit-line-clamp: unset !important;
+  }
+
+  /* LIMIT THE FIRST STORY TO MATCH THE DESIGN */
+
+  .story-one .story-content p {
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical !important;
+    -webkit-line-clamp: 15 !important;
+    overflow: hidden !important;
+  }
+
+  /* ========================================
+     OUR STORY AND LOCATIONS LINKS
+  ======================================== */
+
+  .story-one .text-link,
+  .story-two .text-link {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    align-self: center !important;
+
+    width: 72% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+
+    margin: auto auto 0 !important;
+    padding: 6vw 0 2.5vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.5vw !important;
+    font-weight: 400 !important;
+
+    text-align: left !important;
+    text-decoration: none !important;
+
+    color: #ffffff !important;
+
+    border-bottom: 1px solid
+      rgba(255, 255, 255, 0.65) !important;
+  }
+
+  /* RED ARROW */
+
+  .story-one .text-link::after,
+  .story-two .text-link::after {
+    content: ">" !important;
+
+    position: static !important;
+
+    display: block !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    margin-left: auto !important;
+    padding-right: 1vw !important;
+
+    font-size: 5.5vw !important;
+    font-weight: 400 !important;
+
+    border: none !important;
+    background: transparent !important;
+
+    color: #ed0035 !important;
+
+    transform: none !important;
+  }
+
+  /* ========================================
+     THE STORY - ADDITIONAL SPACING
+  ======================================== */
+
+  .story-panel.story-two {
+    padding-top: 21vw !important;
+    padding-bottom: 10vw !important;
+  }
+
+  .story-two .story-content {
+    min-height: 134vw !important;
+  }
+
+  .story-two .brand-inverse {
+    margin-bottom: 18vw !important;
+  }
+
+  .story-two .story-content h2 {
+    margin-bottom: 8vw !important;
+  }
+
+}

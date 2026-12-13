@@ -1,0 +1,649 @@
+/* ========================================
+   MOBILE NEWSLETTER AND DARK FOOTER
+   MOBILE ONLY - 600px AND BELOW
+======================================== */
+
+@media (max-width: 600px) {
+
+  /* ========================================
+     NEWSLETTER
+  ======================================== */
+
+  .newsletter {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 69vw !important;
+
+    margin: 0 !important;
+    padding: 9.5vw 7.5vw !important;
+    gap: 0 !important;
+
+    background: var(--red) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* NEWSLETTER HEADING */
+
+  .newsletter h2 {
+    width: 100% !important;
+
+    margin: 0 0 13vw !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.6vw !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+
+    white-space: nowrap !important;
+    text-align: left !important;
+    color: #ffffff !important;
+  }
+
+  .newsletter h2 br {
+    display: none !important;
+  }
+
+  /* NEWSLETTER FORM */
+
+  .newsletter form {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 7.5vw !important;
+  }
+
+  /* EMAIL INPUT */
+
+  .newsletter input {
+    flex: none !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+
+    margin: 0 !important;
+    padding: 0 0 2.5vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 6vw !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+
+    color: #ffffff !important;
+    background: transparent !important;
+
+    border: none !important;
+    border-bottom: 1px solid #ffffff !important;
+    border-radius: 0 !important;
+  }
+
+  .newsletter input::placeholder {
+    color: #ffffff !important;
+    opacity: 1 !important;
+  }
+
+  /* SUBMIT BUTTON */
+
+  .newsletter button {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    height: 11vw !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.5vw !important;
+    font-weight: 700 !important;
+
+    background: #ffffff !important;
+    color: #000000 !important;
+
+    border: none !important;
+    border-radius: 4px !important;
+  }
+
+  .newsletter .form-message:empty {
+    display: none !important;
+  }
+
+  /* ========================================
+     DARK FOOTER MAIN LAYOUT
+  ======================================== */
+
+  .footer .footer-main {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+
+    width: 100% !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important;
+
+    background: #252525 !important;
+  }
+
+  /* ========================================
+     DEALER INFORMATION
+  ======================================== */
+
+  .footer .footer-dealer {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 16vw 7vw 0 !important;
+
+    background: #252525 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* DEALER LOGO AND TEXT */
+
+  .footer .footer-dealer .brand {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 5.5vw !important;
+    margin: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.5vw !important;
+    font-weight: 400 !important;
+
+    letter-spacing: 0 !important;
+    color: #ffffff !important;
+  }
+
+  .footer .footer-dealer .brand-mark,
+  .footer .footer-dealer .dealer-logo {
+    width: 13vw !important;
+    height: 11vw !important;
+
+    flex-shrink: 0 !important;
+    object-fit: contain !important;
+  }
+
+  /* DEALER ADDRESS */
+
+  .footer .footer-dealer .footer-address {
+    margin: 9vw 0 8vw !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5vw !important;
+    font-weight: 400 !important;
+    line-height: 1.35 !important;
+
+    color: #ffffff !important;
+  }
+
+  /* PHONE NUMBER */
+
+  .footer .footer-dealer .footer-phone {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 4vw !important;
+    margin: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 6vw !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+
+    color: #ffffff !important;
+  }
+
+.footer .footer-dealer .footer-phone .fa-stack {
+    width: 6vw !important;
+    height: 6vw !important;
+
+    color: var(--red) !important;
+  
+  font-size: 6vw !important;
+  line-height: 1;
+
+  line-height: 6vw !important;
+}
+
+  /* RED HORIZONTAL DIVIDER */
+
+  .footer .footer-dealer .footer-contact-divider {
+    width: 100% !important;
+    height: 1px !important;
+
+    margin: 8vw 0 11vw !important;
+    padding: 0 !important;
+
+    background: rgba(237, 0, 53, 0.65) !important;
+  }
+
+  /* MAP & HOURS AND CONTACT US */
+
+  .footer .footer-dealer .footer-links {
+    display: flex !important;
+    flex-direction: column !important;
+
+    gap: 2vw !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .footer .footer-dealer .footer-links a {
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 4vw !important;
+    margin: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 4.2vw !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+
+    color: #ffffff !important;
+  }
+
+.footer .footer-dealer .footer-links i[class*="fa-"] {
+    width: 4.5vw !important;
+    height: 4.5vw !important;
+
+    flex-shrink: 0 !important;
+    color: var(--red) !important;
+  
+  font-size: 4.5vw !important;
+  line-height: 1;
+}
+
+  /* ========================================
+     SALES HOURS AND SERVICE HOURS
+  ======================================== */
+
+  .footer .hours {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 10.5vw 7vw 13vw !important;
+
+    background: #252525 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* SALES AND SERVICE HEADINGS */
+
+  .footer .hours h3 {
+    margin: 0 0 6vw !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.5vw !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+
+    text-align: left !important;
+    letter-spacing: 0 !important;
+
+    color: #ffffff !important;
+  }
+
+  /* DAYS AND OPENING HOURS */
+
+  .footer .hours p {
+    display: grid !important;
+    grid-template-columns: 62% 38% !important;
+    align-items: center !important;
+
+    width: 100% !important;
+
+    gap: 0 !important;
+    margin: 0 0 1vw !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.7vw !important;
+    font-weight: 500 !important;
+    line-height: 1.45 !important;
+
+    letter-spacing: 0 !important;
+    text-transform: uppercase !important;
+
+    color: #ffffff !important;
+  }
+
+  /* OPENING AND CLOSING TIMES */
+
+  .footer .hours p span {
+    width: auto !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 3.7vw !important;
+    font-weight: 400 !important;
+    line-height: 1.45 !important;
+
+    text-align: left !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
+
+    letter-spacing: 0 !important;
+    color: #eeeeee !important;
+  }
+
+  /* SPACE BETWEEN SALES AND SERVICE HOURS */
+
+  .footer .hours .service-hours {
+    margin-top: 11vw !important;
+    margin-bottom: 6vw !important;
+  }
+
+}
+/* ========================================
+   MOBILE WHITE FOOTER AND BOTTOM FOOTER
+   MOBILE ONLY - 600px AND BELOW
+======================================== */
+
+@media (max-width: 600px) {
+
+  /* ========================================
+     WHITE FOOTER
+  ======================================== */
+
+  .footer .footer-white {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+
+    grid-column: 1 / -1 !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 187vw !important;
+
+    margin: 0 !important;
+    padding: 14vw 7vw 18vw !important;
+    gap: 0 !important;
+
+    background: #ffffff !important;
+    box-sizing: border-box !important;
+  }
+
+  /* QUICK LINKS, SERVICE DEPT., DEALER INFO */
+
+  .footer .footer-white > div:not(.socials) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+
+    width: 100% !important;
+
+    margin: 0 0 10.5vw !important;
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+
+  /* RED SECTION HEADINGS */
+
+  .footer .footer-white h3 {
+    margin: 0 0 5.5vw !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 5.5vw !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+
+    letter-spacing: 0 !important;
+    text-align: left !important;
+
+    color: var(--red) !important;
+  }
+
+  /* FOOTER TEXT LINKS */
+
+  .footer .footer-white > div:not(.socials) a {
+    display: block !important;
+
+    margin: 0 0 1vw !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 4.3vw !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+
+    text-align: left !important;
+    letter-spacing: 0 !important;
+
+    color: #333333 !important;
+    text-decoration: none !important;
+  }
+
+  /* ========================================
+     SOCIAL MEDIA AND GRAY DIVIDER
+  ======================================== */
+
+  .footer .footer-white .socials {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 14.5vw 0 0 !important;
+
+    gap: 3vw !important;
+
+    border-top: 1px solid #cccccc !important;
+  }
+
+  /* RED SOCIAL MEDIA CIRCLES */
+
+  .footer .footer-white .socials a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 14vw !important;
+    height: 14vw !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    flex-shrink: 0 !important;
+
+    border-radius: 50% !important;
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* SOCIAL MEDIA ICON SIZE */
+
+  .footer .footer-white .socials a svg {
+    display: block !important;
+
+    width: 8vw !important;
+    height: 8vw !important;
+
+    color: #ffffff !important;
+  }
+
+.footer .footer-white .socials a i[class*="fa-"] {
+    display: block !important;
+
+    width: 8vw !important;
+    height: 8vw !important;
+
+    color: #ffffff !important;
+  
+  font-size: 8vw !important;
+  line-height: 1;
+}
+
+  /* ========================================
+     BOTTOM COPYRIGHT FOOTER
+  ======================================== */
+
+  .footer .footer-bottom {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 89vw !important;
+
+    margin: 0 !important;
+    padding: 12vw 5vw 11vw !important;
+
+    gap: 0 !important;
+
+    background: #252525 !important;
+    box-sizing: border-box !important;
+
+    text-align: center !important;
+  }
+
+  /* COPYRIGHT AND PIXEL MOTION CONTAINER */
+
+  .footer .footer-bottom-brand {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    gap: 5.5vw !important;
+
+    text-align: center !important;
+  }
+
+  /* COPYRIGHT TEXT */
+
+  .footer .footer-bottom-brand small {
+    display: block !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 2.8vw !important;
+    font-weight: 500 !important;
+    line-height: 1.3 !important;
+
+    letter-spacing: 0 !important;
+    text-align: center !important;
+
+    color: #ffffff !important;
+  }
+
+  /* PIXEL MOTION LOGO */
+
+  .footer .footer-bottom-logo {
+    display: block !important;
+
+    width: 54vw !important;
+    max-width: 100% !important;
+    height: auto !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    object-fit: contain !important;
+  }
+
+  /* ========================================
+     PRIVACY AND SITE MAP
+  ======================================== */
+
+  .footer .footer-bottom-links {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    margin: 5.5vw 0 0 !important;
+    padding: 0 !important;
+
+    gap: 4.5vw !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 2.9vw !important;
+    font-weight: 500 !important;
+    line-height: 1.3 !important;
+
+    color: #ffffff !important;
+  }
+
+  .footer .footer-bottom-links a {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+    text-decoration: none !important;
+  }
+
+  .footer .footer-bottom-links span {
+    color: var(--red) !important;
+  }
+
+  /* ========================================
+     DISCLAIMER
+  ======================================== */
+
+  .footer .footer-disclaimer {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 25vw auto 0 !important;
+    padding: 0 !important;
+
+    font-family: "Work Sans", sans-serif !important;
+    font-size: 2.9vw !important;
+    font-weight: 500 !important;
+    line-height: 1.2 !important;
+
+    letter-spacing: 0 !important;
+    text-align: center !important;
+
+    color: #ffffff !important;
+  }
+
+}

@@ -1,0 +1,312 @@
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 900px) {
+
+  .topbar {
+    min-height: 64px;
+    height: 64px;
+    padding-inline: 20px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+
+  @media (max-width: 900px) {
+  .brand-mark {
+    width: 45px;
+    height: 40px;
+  }
+}
+
+  .top-contact {
+    gap: 5px;
+  }
+
+  .contact-top {
+    gap: 8px;
+    font-size: 9px;
+  }
+
+  .contact-top strong {
+    font-size: 11px;
+  }
+
+  .contact-bottom {
+    gap: 8px;
+  }
+
+  .contact-bottom > a {
+    font-size: 10px;
+  }
+
+  .navbar {
+    top: 64px;
+    gap: 5px;
+  }
+
+  .nav-links a {
+    padding-inline: 11px;
+    font-size: 11px;
+  }
+
+  .categories {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 25px;
+  }
+
+  .category img {
+    height: 105px;
+  }
+
+  .wide-placeholder {
+    min-height: 270px;
+  }
+
+  .promotion {
+    grid-template-columns: 1fr 42%;
+  }
+
+  .promotion-copy {
+    padding-inline: 30px;
+  }
+
+  .promotion > img {
+    height: 260px;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 20px;
+  }
+
+  .vehicle-card > img {
+    height: 230px;
+  }
+
+  .team {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .review-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-white {
+    grid-column: 1 / -1;
+  }
+
+  .footer-dealer {
+    padding-left: 32px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 600px) {
+
+  html {
+    scroll-padding-top: 65px;
+  }
+
+  body {
+    font-size: 13px;
+  }
+
+  .section-wrap {
+    width: calc(100% - 32px);
+  }
+
+   /* Mobile button default */
+
+  .button {
+    min-height: 38px;
+  }
+
+  .categories {
+    width: calc(100% - 24px);
+    padding-block: 25px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 12px;
+  }
+
+  .category img {
+    height: 95px;
+  }
+
+  .category strong {
+    font-size: 14px;
+  }
+
+  .featured {
+    padding-block: 36px 42px;
+  }
+
+  .section-heading h2 {
+    font-size: 26px;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 12px;
+  }
+
+  .vehicle-card > img {
+    height: 135px;
+  }
+
+  .vehicle-info {
+    padding-inline: 0;
+  }
+
+  .vehicle-info h3 {
+    font-size: 10px;
+  }
+
+  .vehicle-info p,
+  .vehicle-info small {
+    font-size: 9px;
+  }
+
+  .vehicle-info > a {
+    padding: 4px 9px;
+    font-size: 10px;
+  }
+
+  .team {
+    padding: 30px 18px;
+    gap: 25px;
+  }
+
+  .team-copy h2 {
+    font-size: 24px;
+  }
+
+  .avatar {
+    width: min(23vw, 88px);
+  }
+
+  .story-panel {
+    min-height: 360px;
+    padding: 35px 16px;
+  }
+
+  .story-one,
+  .story-two {
+    justify-content: center;
+    background-position: center;
+  }
+
+  .story-content {
+    width: 100%;
+    max-width: 430px;
+    padding: 20px;
+    background: rgba(0,0,0,.42);
+  }
+
+  .story-content h2 {
+    font-size: 25px;
+  }
+
+  .story-content p {
+    font-size: 11px;
+  }
+
+  .map-section iframe {
+    height: 280px;
+  }
+
+  .reviews {
+    padding-block: 35px;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .review-card {
+    padding: 11px 9px;
+  }
+
+  .review-top strong {
+    font-size: 9px;
+  }
+
+  .review-card p {
+    font-size: 9px;
+  }
+
+  .newsletter {
+    padding: 28px 20px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .newsletter h2 {
+    font-size: 27px;
+  }
+
+  .newsletter form {
+    gap: 8px;
+  }
+
+  .newsletter input {
+    padding-inline: 5px;
+  }
+
+  .newsletter button {
+    padding-inline: 15px;
+  }
+
+  .form-message {
+    grid-column: 1;
+    margin: -12px 0 0;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-dealer,
+  .hours {
+    padding: 28px 22px;
+  }
+
+  .footer-white {
+    grid-column: auto;
+    padding: 28px 20px;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 15px;
+  }
+
+  .footer-white .socials {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ==============================
+   REDUCED MOTION ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+

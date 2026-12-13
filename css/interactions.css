@@ -1,0 +1,510 @@
+/* ========================================
+   NAVIGATION HOVER AND SELECTED EFFECTS
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* DEFAULT NAVIGATION LINKS */
+
+.navbar .nav-links a {
+  background: transparent !important;
+  color: #ffffff !important;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+/* SELECTED NAVIGATION LINK */
+
+.navbar .nav-links a.nav-selected {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+/* HOME ICON DEFAULT */
+
+.navbar .home-link {
+  background: transparent !important;
+  color: #ffffff !important;
+
+  transition: color 0.25s ease;
+}
+
+.navbar .home-link i[class*="fa-"] {
+  fill: currentColor !important;
+
+  transition: fill 0.25s ease;
+}
+
+/* HOME ICON SELECTED */
+
+.navbar .home-link.nav-selected {
+  color: var(--red) !important;
+}
+
+/* DESKTOP AND DEVICES WITH MOUSE HOVER */
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* NORMAL NAVIGATION HOVER */
+
+  .navbar .nav-links a:hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* AMAZING DEALS REVERSE HOVER */
+
+  .navbar .nav-links a[href="#promotions"].nav-selected:hover {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  /* HOME ICON HOVER */
+
+  .navbar .home-link:hover {
+    background: transparent !important;
+    color: var(--red) !important;
+  }
+
+}
+
+/* TOUCHSCREEN PRESS EFFECT */
+
+.navbar .nav-links a:active {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+.navbar .home-link:active {
+  color: var(--red) !important;
+}
+/* ========================================
+   SINGLE RED BUTTON HOVER EFFECT
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* ========================================
+     NAVIGATION BUTTONS
+  ======================================== */
+
+  /* Remove selected red background while
+     hovering over another navigation link */
+
+  .navbar:has(.home-link:hover)
+.nav-links a.nav-selected {
+  background: transparent !important;
+}
+
+  /* Hovered navigation button becomes red */
+
+  .navbar .nav-links a:hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* Amazing Deals reverse hover */
+
+  .navbar .nav-links a[href="#promotions"].nav-selected:hover {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  /* Remove selected background when
+     hovering over the home icon */
+
+  .navbar:has(.home-link:hover)
+  .nav-links a.nav-selected {
+    background: transparent !important;
+  }
+
+  /* Home icon becomes red */
+
+  .navbar .home-link:hover {
+    color: var(--red) !important;
+  }
+
+  /* ========================================
+     HERO ACTION BUTTONS
+  ======================================== */
+
+  /* Shop New default red background */
+
+  .hero-actions .button-red {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* Shop Pre-Owned and Specials default */
+
+  .hero-actions .button-glass {
+    background: rgba(255, 255, 255, 0.30) !important;
+    color: #ffffff !important;
+  }
+
+  /* Hovered hero button becomes red */
+
+  .hero-actions .button-glass:hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* Shop New reverse hover */
+
+  .hero-actions .button-red:hover {
+    background: rgba(255, 255, 255, 0.30) !important;
+    color: #ffffff !important;
+  }
+
+}
+/* ========================================
+   HOME ICON NAVIGATION DIVIDER
+======================================== */
+
+.navbar .home-link {
+  border-right: none !important;
+}
+
+/* Desktop navigation divider */
+
+@media (min-width: 901px) {
+
+  .navbar .nav-links a:first-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.4) !important;
+  }
+
+}
+/* ========================================
+   OUR STORY AND LOCATIONS ARROW ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* KEEP THE LINKS STATIONARY */
+
+.story-one .text-link,
+.story-two .text-link,
+.story-one .text-link:hover,
+.story-two .text-link:hover,
+.story-one .text-link:active,
+.story-two .text-link:active {
+  color: #ffffff !important;
+  transform: none !important;
+  border-bottom-color: rgba(255, 255, 255, 0.65) !important;
+}
+
+/* RED ARROW DEFAULT POSITION */
+
+.story-one .text-link::after,
+.story-two .text-link::after {
+  display: inline-block !important;
+
+  color: var(--red) !important;
+
+  translate: -4px 0 !important;
+
+  transition: translate 0.3s ease !important;
+}
+
+/* MOVE ARROW WITHOUT PASSING THE UNDERLINE */
+
+.story-one .text-link:hover::after,
+.story-two .text-link:hover::after,
+.story-one .text-link:focus-visible::after,
+.story-two .text-link:focus-visible::after,
+.story-one .text-link:active::after,
+.story-two .text-link:active::after {
+  translate: 0 0 !important;
+
+  color: var(--red) !important;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .story-one .text-link::after,
+  .story-two .text-link::after {
+    transition: none !important;
+    translate: 0 0 !important;
+  }
+
+}
+/* ========================================
+   BOTTOM FOOTER LINK ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* PIXEL MOTION CLICKABLE LOGO */
+
+.footer .pixel-motion-link {
+  display: inline-block;
+  max-width: 100%;
+  cursor: pointer;
+  text-decoration: none;
+
+  transform: none !important;
+}
+
+/* PRIVACY AND SITE MAP DEFAULT */
+
+.footer .footer-bottom-links a {
+  color: #ffffff !important;
+
+  transform: none !important;
+
+  transition: color 0.3s ease !important;
+}
+
+/* PRIVACY AND SITE MAP HOVER */
+
+.footer .footer-bottom-links a:hover,
+.footer .footer-bottom-links a:focus-visible,
+.footer .footer-bottom-links a:active {
+  color: var(--red) !important;
+
+  transform: none !important;
+
+  text-decoration: none !important;
+}
+/* ========================================
+   VALUE YOUR TRADE - ARROW ANIMATION ONLY
+======================================== */
+
+.contact-bottom .trade-button,
+.contact-bottom .trade-button:hover,
+.contact-bottom .trade-button:active {
+  color: var(--red) !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.contact-bottom .trade-button i[class*="fa-"] {
+  transform-origin: center;
+  transition: transform 0.4s ease !important;
+}
+
+.contact-bottom .trade-button:hover i[class*="fa-"],
+.contact-bottom .trade-button:focus-visible i[class*="fa-"],
+.contact-bottom .trade-button:active i[class*="fa-"] {
+  transform: rotate(180deg) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+.contact-bottom .trade-button i[class*="fa-"] {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+/* ========================================
+   NEWSLETTER SUBMIT BUTTON HOVER ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+.newsletter button[type="submit"] {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #ffffff !important;
+
+  transform: none !important;
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease !important;
+}
+
+/* SUBMIT BUTTON HOVER */
+
+.newsletter button[type="submit"]:hover,
+.newsletter button[type="submit"]:focus-visible,
+.newsletter button[type="submit"]:active {
+  background-color: var(--red) !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+
+  transform: none !important;
+}
+/* ========================================
+   KEEP DEFAULT RED BUTTONS
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* AMAZING DEALS DEFAULT RED */
+
+.navbar .nav-links a[href="#promotions"] {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+/* SHOP NEW DEFAULT RED */
+
+.hero-actions .button-red {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+/* HOVER ANIMATIONS */
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* Amazing Deals becomes transparent
+     only when directly hovered */
+
+  .navbar .nav-links a[href="#promotions"]:hover {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  /* Shop New becomes translucent
+     only when directly hovered */
+
+  .hero-actions .button-red:hover {
+    background: rgba(255, 255, 255, 0.30) !important;
+    color: #ffffff !important;
+  }
+
+}
+/* ========================================
+   PROMOTIONS AND EVENTS HOVER ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* DEFAULT TEXT AND UNDERLINE */
+
+.promotion .mini-links a {
+  color: #ffffff !important;
+  border-bottom-color: rgba(255, 255, 255, 0.6) !important;
+
+  transform: none !important;
+  animation: none !important;
+
+  transition: border-bottom-color 0.3s ease !important;
+}
+
+/* DEFAULT ARROW */
+
+.promotion .mini-links a::after {
+  border-top-color: #ffffff !important;
+  border-right-color: #ffffff !important;
+
+  transform: rotate(45deg) !important;
+  translate: 0 0 !important;
+
+  animation: none !important;
+
+  transition:
+    translate 0.3s ease,
+    border-color 0.3s ease !important;
+}
+
+/* RED UNDERLINE WHEN HOVERED */
+
+.promotion .mini-links a:hover,
+.promotion .mini-links a:focus-visible,
+.promotion .mini-links a:active {
+  color: #ffffff !important;
+  border-bottom-color: var(--red) !important;
+
+  transform: none !important;
+}
+
+/* ARROW TURNS RED WITHOUT MOVEMENT */
+
+.promotion .mini-links a:hover::after,
+.promotion .mini-links a:focus-visible::after,
+.promotion .mini-links a:active::after {
+  border-top-color: var(--red) !important;
+  border-right-color: var(--red) !important;
+
+  translate: 0 0 !important;
+
+  animation: none !important;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .promotion .mini-links a::after {
+    translate: 0 0 !important;
+    transition: none !important;
+  }
+
+}
+/* ========================================
+   PROMOTIONS HEADING - TABLET AND MOBILE
+======================================== */
+
+/* TABLET MODE */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .promotion .promotion-copy h2 {
+    font-family: "Teko", sans-serif !important;
+    font-weight: 600 !important;
+  }
+
+}
+
+/* MOBILE MODE */
+
+@media (max-width: 600px) {
+
+  .promotion .promotion-copy h2 {
+    font-family: "Teko" !important;
+    font-weight: 600 !important;
+
+    width: 82% !important;
+    max-width: 82% !important;
+
+    line-height: 1.1 !important;
+    color: #ffffff !important;
+  }
+
+}
+/* NAVIGATION HOVER AND CLICK BEHAVIOR */
+
+.navbar .nav-links a:not([href="#promotions"]),
+.navbar .nav-links a:not([href="#promotions"]).active,
+.navbar .nav-links a:not([href="#promotions"]).nav-selected {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+/* Red background only when hovering */
+@media (hover: hover) and (pointer: fine) {
+  .navbar .nav-links a:not([href="#promotions"]):hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+}
+/* VALUE YOUR TRADE - ICON ONLY HOVER ANIMATION */
+
+.contact-bottom .trade-button,
+.contact-bottom .trade-button:hover,
+.contact-bottom .trade-button:focus-visible,
+.contact-bottom .trade-button:active {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  color: var(--red) !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+/* Arrow icon animation */
+
+.contact-bottom .trade-button i[class*="fa-"] {
+  transition: transform 0.4s ease !important;
+  transform: rotate(0deg);
+}
+
+/* Rotate only the arrow icon */
+
+.contact-bottom .trade-button:hover i[class*="fa-"] {
+  transform: rotate(180deg) !important;
+}

@@ -1,0 +1,522 @@
+/* ==============================
+   HEADER CONTACT HOVER ANIMATION
+============================== */
+
+.contact-address,
+.contact-phone {
+  display: inline-block;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.contact-address {
+  color: #222;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.contact-phone {
+  color: var(--red);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .contact-address:hover {
+    color: var(--red);
+    transform: translateY(-2px);
+  }
+
+  .contact-phone:hover {
+    color: var(--red-dark);
+    transform: translateY(-2px);
+  }
+
+}
+
+.contact-address:active,
+.contact-phone:active {
+  transform: scale(0.97);
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .top-contact {
+    width: 420px;
+    max-width: 60%;
+  }
+
+  .contact-address {
+    font-size: 9px;
+  }
+
+  .contact-phone {
+    font-size: 11px;
+  }
+
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+
+  .contact-address,
+  .contact-phone {
+    transition: none;
+    transform: none !important;
+  }
+
+}
+/* ==============================
+   HEADER ICONS AND HOVER ANIMATIONS
+============================== */
+
+/* DEALER LOGO */
+
+.topbar .brand {
+  font-family: var(--body-font);
+  font-size: 27px;
+  font-weight: 500;
+  letter-spacing: 0;
+  gap: 15px;
+  cursor: pointer;
+  transition: color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.topbar .brand .dealer-logo {
+  width: 55px !important;
+  height: 48px !important;
+  object-fit: contain;
+  opacity: 0.8 !important;
+  transition: transform 0.25s ease,
+              opacity 0.25s ease;
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.contact-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.contact-bottom > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.25s ease,
+              transform 0.25s ease,
+              background-color 0.25s ease;
+}
+
+.contact-bottom > a[aria-label] {
+  color: #000;
+}
+
+.contact-bottom > a[aria-label] svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  transition: fill 0.25s ease;
+}
+
+.contact-bottom > a[aria-label] i[class*="fa-"] {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  transition: fill 0.25s ease;
+
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* EVENTS BUTTON */
+
+.contact-bottom .event-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  margin-left: 5px;
+  padding: 5px 8px;
+  min-height: 23px;
+
+  background-color: #244d9a;
+  color: #fff;
+
+  font-family: Arial, sans-serif;
+  font-size: 9px !important;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.event-button i[class*="fa-"] {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+
+  font-size: 12px;
+  line-height: 1;
+}
+
+/* VALUE YOUR TRADE */
+
+.contact-bottom .trade-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  color: var(--red);
+  font-family: Arial, sans-serif;
+  font-size: 9px !important;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.trade-button i[class*="fa-"] {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  transition: transform 0.4s ease;
+
+  font-size: 13px;
+  line-height: 1;
+}
+
+/* HOVER ANIMATIONS */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .topbar .brand:hover {
+    color: var(--red);
+    transform: scale(1.03);
+  }
+
+  .topbar .brand:hover .dealer-logo {
+    transform: scale(1.08);
+    opacity: 1 !important;
+  }
+
+  .contact-bottom > a[aria-label]:hover {
+    color: var(--red);
+    transform: translateY(-3px) scale(1.15);
+  }
+
+  .contact-bottom .event-button:hover {
+    background-color: #183b7c;
+    transform: translateY(-2px);
+  }
+
+  .contact-bottom .trade-button:hover {
+  color: var(--red) !important;
+  transform: none !important;
+}
+
+.trade-button:hover i[class*="fa-"] {
+  transform: rotate(180deg);
+}
+}
+
+/* CLICK ANIMATION */
+
+.topbar .brand:active,
+.contact-bottom > a:active {
+  transform: scale(0.95);
+}
+/* TABLET HEADER */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .topbar .brand {
+    font-size: 21px;
+    gap: 10px;
+  }
+
+  .topbar .brand .dealer-logo {
+    width: 45px !important;
+    height: 40px !important;
+  }
+
+  .contact-bottom {
+    gap: 8px;
+  }
+
+  .contact-bottom > a[aria-label] svg {
+    width: 14px;
+    height: 14px;
+  }
+
+.contact-bottom > a[aria-label] i[class*="fa-"] {
+    width: 14px;
+    height: 14px;
+  
+  font-size: 14px;
+  line-height: 1;
+}
+
+  .contact-bottom .event-button,
+  .contact-bottom .trade-button {
+    font-size: 8px !important;
+  }
+
+.event-button i[class*="fa-"],
+.trade-button i[class*="fa-"] {
+    width: 11px;
+    height: 11px;
+  
+  font-size: 11px;
+  line-height: 1;
+}
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 600px) {
+
+  .topbar .brand {
+    font-size: 17px;
+    gap: 10px;
+  }
+
+  .topbar .brand .dealer-logo {
+    width: 40px !important;
+    height: 36px !important;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .topbar .brand,
+  .topbar .brand .dealer-logo,
+  .contact-bottom > a,
+  .contact-bottom svg {
+    transition: none !important;
+    transform: none !important;
+  }
+
+.contact-bottom i[class*="fa-"] {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+/* ==============================
+   HERO BUTTON HOVER ANIMATIONS
+============================== */
+
+.hero-actions .button {
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* All three buttons */
+  .hero-actions .button:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  }
+
+  /* SHOP NEW */
+  .hero-actions .button-red:hover {
+    background-color: var(--red-dark);
+    color: #fff;
+  }
+
+  /* SHOP PRE-OWNED and SPECIALS */
+  .hero-actions .button-glass:hover {
+    background-color: var(--red);
+    border-color: var(--red);
+    color: #fff;
+  }
+}
+
+/* Animation when clicked */
+.hero-actions .button:active {
+  transform: scale(0.97);
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .hero-actions .button {
+    transition: none;
+    transform: none !important;
+  }
+}
+/* ========================================
+   PROMOTIONS AND EVENTS ARROW ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* KEEP TEKO HEADING */
+
+.promotion .promotion-copy h2 {
+  font-family: "Teko" !important;
+  font-weight: 600 !important;
+}
+
+/* KEEP THE LINKS STATIONARY */
+
+.promotion .mini-links a,
+.promotion .mini-links a:hover,
+.promotion .mini-links a:active {
+  font-family: "Work Sans", sans-serif !important;
+
+  color: #ffffff !important;
+  border-bottom-color: rgba(255, 255, 255, 0.6) !important;
+
+  transform: none !important;
+}
+
+/* ARROW DEFAULT POSITION */
+
+.promotion .mini-links a::after {
+  display: inline-block !important;
+
+  transform: rotate(45deg) !important;
+  translate: 0 0;
+
+  border-top-color: #ffffff !important;
+  border-right-color: #ffffff !important;
+
+  transition:
+    translate 0.3s ease,
+    border-color 0.3s ease !important;
+
+  flex-shrink: 0 !important;
+}
+
+/* FLOAT AND TURN RED WHEN HOVERED */
+
+.promotion .mini-links a:hover::after,
+.promotion .mini-links a:focus-visible::after,
+.promotion .mini-links a:active::after {
+  border-top-color: var(--red) !important;
+  border-right-color: var(--red) !important;
+
+  animation: promotionArrowFloat 0.9s ease-in-out infinite;
+}
+
+/* ALLOW THE FLOATING ANIMATION */
+
+.promotion .mini-links a::after {
+  translate: 0 0;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .promotion .mini-links a::after {
+    animation: none !important;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .promotion .mini-links a::after {
+    transition: none !important;
+    translate: 0 0 !important;
+  }
+}
+
+/* TABLET */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .promotion {
+    padding-inline: 6%;
+    grid-template-columns: 46% 54%;
+  }
+
+  .promotion-copy {
+    padding: 25px 20px 25px 0;
+  }
+
+  .promotion-copy h2 {
+    font-size: 25px;
+    margin-bottom: 30px;
+  }
+
+  .promotion > img {
+    width: 100%;
+    height: auto;
+  }
+
+  .mini-links {
+    max-width: 100%;
+    gap: 12px;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .mini-links a,
+  .mini-links a::after {
+    transition: none;
+    transform: none;
+  }
+
+  .mini-links a::after {
+    transform: rotate(45deg);
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .featured .vehicle-grid.carousel-ready,
+  .featured .vehicle-card > img,
+  .featured .vehicle-info > a,
+  .featured .dot::before {
+    transition: none !important;
+  }
+}
+/* QUICK ACTIONS RESPONSIVE HEIGHT */
+
+.quick-actions,
+.quick-actions .quick-action {
+  height: clamp(160px, 15.6vw, 300px);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .quick-actions,
+  .quick-actions .quick-action {
+    height: 140px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .quick-actions,
+  .quick-actions .quick-action {
+    height: 95px;
+  }
+}

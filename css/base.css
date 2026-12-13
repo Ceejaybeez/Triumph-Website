@@ -1,0 +1,102 @@
+:root {
+  --red: #ed0035;
+  --red-dark: #c9002c;
+  --charcoal: #252525;
+  --black: #151515;
+  --gray: #777;
+  --light-gray: #ededed;
+  --white: #fff;
+  --heading-font: "Work Sans", Arial, sans-serif;
+  --body-font: "Work Sans", Arial, sans-serif;
+  --content-width: 1200px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  margin: 0;
+  color: var(--charcoal);
+  background: var(--white);
+  font-family: var(--body-font);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #ff7895;
+  outline-offset: 3px;
+}
+
+.section-wrap {
+  width: min(var(--content-width), calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.eyebrow {
+width: 358;
+height: 48;
+opacity: 1;
+top: 133px;
+left: 132px;
+
+  margin: 0 0 7px;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: 0%;
+  text-transform: Semibold;
+  font-family: "Work Sans";
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3,
+.button,
+.nav-links,
+.quick-action,
+.section-heading,
+.vehicle-info > a,
+.footer h3 {
+  font-family: var(--heading-font);
+  text-transform: uppercase;
+}
+
