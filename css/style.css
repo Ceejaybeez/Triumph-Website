@@ -73,7 +73,7 @@ top: 133px;
 left: 132px;
 
   margin: 0 0 7px;
-  font-size: 48px;
+  font-size: 36px;
   font-weight: 600;
   letter-spacing: 0%;
   text-transform: Semibold;
@@ -3427,13 +3427,13 @@ h3,
   }
 
   .contact-bottom .trade-button:hover {
-    color: var(--red-dark);
-    transform: translateY(-2px);
-  }
+  color: var(--red) !important;
+  transform: none !important;
+}
 
-  .trade-button:hover svg {
-    transform: rotate(180deg);
-  }
+.trade-button:hover svg {
+  transform: rotate(180deg);
+}
 }
 
 /* CLICK ANIMATION */
@@ -3552,36 +3552,100 @@ h3,
     transform: none !important;
   }
 }
-/* ==============================
-   PROMOTIONS AND EVENTS ANIMATION
-============================== */
+/* ========================================
+   PROMOTIONS AND EVENTS ARROW ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
 
-@media (hover: hover) and (pointer: fine) {
+/* KEEP TEKO HEADING */
 
-  .mini-links a:hover {
-    color: var(--red);
-    border-bottom-color: var(--red);
-    transform: translateY(-3px);
+.promotion .promotion-copy h2 {
+  font-family: "Teko" !important;
+  font-weight: 600 !important;
+}
+
+
+/* KEEP THE LINKS STATIONARY */
+
+.promotion .mini-links a,
+.promotion .mini-links a:hover,
+.promotion .mini-links a:active {
+  font-family: "Work Sans", sans-serif !important;
+
+  color: #ffffff !important;
+  border-bottom-color: rgba(255, 255, 255, 0.6) !important;
+
+  transform: none !important;
+}
+
+
+/* ARROW DEFAULT POSITION */
+
+.promotion .mini-links a::after {
+  display: inline-block !important;
+
+  transform: rotate(45deg) !important;
+  translate: 0 0;
+
+  border-top-color: #ffffff !important;
+  border-right-color: #ffffff !important;
+
+  transition:
+    translate 0.3s ease,
+    border-color 0.3s ease !important;
+
+  flex-shrink: 0 !important;
+}
+
+
+/* FLOATING ARROW ANIMATION */
+
+@keyframes promotionArrowFloat {
+  0%, 100% {
+    translate: 0 0;
   }
 
-  .mini-links a:hover::after {
-    transform: translateX(4px) rotate(45deg);
+  50% {
+    translate: 10px 0;
   }
 }
 
-.mini-links a:active {
-  transform: scale(0.97);
+
+/* FLOAT AND TURN RED WHEN HOVERED */
+
+.promotion .mini-links a:hover::after,
+.promotion .mini-links a:focus-visible::after,
+.promotion .mini-links a:active::after {
+  border-top-color: var(--red) !important;
+  border-right-color: var(--red) !important;
+
+  animation: promotionArrowFloat 0.9s ease-in-out infinite;
 }
 
-/* DESKTOP BACKGROUND */
 
-@media (min-width: 901px) {
+/* ALLOW THE FLOATING ANIMATION */
 
-  .promotion::before {
-    top: 20%;
-    bottom: 13.5%;
+.promotion .mini-links a::after {
+  translate: 0 0;
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .promotion .mini-links a::after {
+    animation: none !important;
   }
+}
 
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .promotion .mini-links a::after {
+    transition: none !important;
+    translate: 0 0 !important;
+  }
 }
 
 /* TABLET */
@@ -8752,4 +8816,324 @@ h3,
     color: #ffffff !important;
   }
 
+}
+/* ========================================
+   NAVIGATION HOVER AND SELECTED EFFECTS
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* DEFAULT NAVIGATION LINKS */
+
+.navbar .nav-links a {
+  background: transparent !important;
+  color: #ffffff !important;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+
+/* SELECTED NAVIGATION LINK */
+
+.navbar .nav-links a.nav-selected {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+
+/* HOME ICON DEFAULT */
+
+.navbar .home-link {
+  background: transparent !important;
+  color: #ffffff !important;
+
+  transition: color 0.25s ease;
+}
+
+.navbar .home-link svg,
+.navbar .home-link svg path {
+  fill: currentColor !important;
+
+  transition: fill 0.25s ease;
+}
+
+
+/* HOME ICON SELECTED */
+
+.navbar .home-link.nav-selected {
+  color: var(--red) !important;
+}
+
+
+/* DESKTOP AND DEVICES WITH MOUSE HOVER */
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* NORMAL NAVIGATION HOVER */
+
+  .navbar .nav-links a:hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* AMAZING DEALS REVERSE HOVER */
+
+  .navbar .nav-links a[href="#promotions"].nav-selected:hover {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  /* HOME ICON HOVER */
+
+  .navbar .home-link:hover {
+    background: transparent !important;
+    color: var(--red) !important;
+  }
+
+}
+
+
+/* TOUCHSCREEN PRESS EFFECT */
+
+.navbar .nav-links a:active {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+.navbar .home-link:active {
+  color: var(--red) !important;
+}
+/* ========================================
+   SINGLE RED BUTTON HOVER EFFECT
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* ========================================
+     NAVIGATION BUTTONS
+  ======================================== */
+
+  /* Remove selected red background while
+     hovering over another navigation link */
+
+  .navbar:has(.nav-links a:hover)
+  .nav-links a.nav-selected:not(:hover) {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  /* Hovered navigation button becomes red */
+
+  .navbar .nav-links a:hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* Amazing Deals reverse hover */
+
+  .navbar .nav-links a[href="#promotions"].nav-selected:hover {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  /* Remove selected background when
+     hovering over the home icon */
+
+  .navbar:has(.home-link:hover)
+  .nav-links a.nav-selected {
+    background: transparent !important;
+  }
+
+  /* Home icon becomes red */
+
+  .navbar .home-link:hover {
+    color: var(--red) !important;
+  }
+
+
+  /* ========================================
+     HERO ACTION BUTTONS
+  ======================================== */
+
+  /* Shop New default red background */
+
+  .hero-actions .button-red {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* Shop Pre-Owned and Specials default */
+
+  .hero-actions .button-glass {
+    background: rgba(255, 255, 255, 0.30) !important;
+    color: #ffffff !important;
+  }
+
+  /* Shop New becomes translucent when
+     hovering over another hero button */
+
+  .hero-actions:has(.button-glass:hover)
+  .button-red {
+    background: rgba(255, 255, 255, 0.30) !important;
+  }
+
+  /* Hovered hero button becomes red */
+
+  .hero-actions .button-glass:hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+
+  /* Shop New reverse hover */
+
+  .hero-actions .button-red:hover {
+    background: rgba(255, 255, 255, 0.30) !important;
+    color: #ffffff !important;
+  }
+
+}
+/* ========================================
+   HOME ICON NAVIGATION DIVIDER
+======================================== */
+
+.navbar .home-link {
+  border-right: none !important;
+}
+
+/* Desktop navigation divider */
+
+@media (min-width: 901px) {
+
+  .navbar .nav-links a:first-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.4) !important;
+  }
+
+}
+/* ========================================
+   OUR STORY AND LOCATIONS ARROW ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* KEEP THE LINKS STATIONARY */
+
+.story-one .text-link,
+.story-two .text-link,
+.story-one .text-link:hover,
+.story-two .text-link:hover,
+.story-one .text-link:active,
+.story-two .text-link:active {
+  color: #ffffff !important;
+  transform: none !important;
+  border-bottom-color: rgba(255, 255, 255, 0.65) !important;
+}
+
+
+/* RED ARROW DEFAULT POSITION */
+
+.story-one .text-link::after,
+.story-two .text-link::after {
+  display: inline-block !important;
+
+  color: var(--red) !important;
+
+  translate: 0 0 !important;
+
+  transition: translate 0.3s ease !important;
+}
+
+
+/* MOVE ONLY THE ARROW WHEN HOVERED */
+
+.story-one .text-link:hover::after,
+.story-two .text-link:hover::after,
+.story-one .text-link:focus-visible::after,
+.story-two .text-link:focus-visible::after,
+.story-one .text-link:active::after,
+.story-two .text-link:active::after {
+  translate: 10px 0 !important;
+
+  color: var(--red) !important;
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .story-one .text-link::after,
+  .story-two .text-link::after {
+    transition: none !important;
+    translate: 0 0 !important;
+  }
+
+}
+/* ========================================
+   BOTTOM FOOTER LINK ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* PIXEL MOTION CLICKABLE LOGO */
+
+.footer .pixel-motion-link {
+  display: inline-block;
+  max-width: 100%;
+  cursor: pointer;
+  text-decoration: none;
+
+  transform: none !important;
+}
+
+
+/* PRIVACY AND SITE MAP DEFAULT */
+
+.footer .footer-bottom-links a {
+  color: #ffffff !important;
+
+  transform: none !important;
+
+  transition: color 0.3s ease !important;
+}
+
+
+/* PRIVACY AND SITE MAP HOVER */
+
+.footer .footer-bottom-links a:hover,
+.footer .footer-bottom-links a:focus-visible,
+.footer .footer-bottom-links a:active {
+  color: var(--red) !important;
+
+  transform: none !important;
+
+  text-decoration: none !important;
+}
+/* ========================================
+   VALUE YOUR TRADE - ARROW ANIMATION ONLY
+======================================== */
+
+.contact-bottom .trade-button,
+.contact-bottom .trade-button:hover,
+.contact-bottom .trade-button:active {
+  color: var(--red) !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.contact-bottom .trade-button svg {
+  transform-origin: center;
+  transition: transform 0.4s ease !important;
+}
+
+.contact-bottom .trade-button:hover svg,
+.contact-bottom .trade-button:focus-visible svg,
+.contact-bottom .trade-button:active svg {
+  transform: rotate(180deg) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-bottom .trade-button svg {
+    transition: none !important;
+    transform: none !important;
+  }
 }

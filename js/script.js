@@ -3,6 +3,64 @@ document.addEventListener("DOMContentLoaded", () => {
   const navbar = document.querySelector(".navbar");
   const navLinks = document.querySelectorAll(".nav-links a");
 
+
+  // ========================================
+  // NAVIGATION SELECTED STATE
+  // ========================================
+
+  const homeLink = document.querySelector(".navbar .home-link");
+
+  const navigationItems = document.querySelectorAll(
+    ".navbar .nav-links a, .navbar .home-link"
+  );
+
+  function selectNavigation(selectedLink) {
+
+    navigationItems.forEach((link) => {
+      link.classList.remove("nav-selected");
+    });
+
+    if (selectedLink) {
+      selectedLink.classList.add("nav-selected");
+    }
+
+  }
+
+
+  // AMAZING DEALS SELECTED BY DEFAULT
+
+  const defaultNavLink = document.querySelector(
+    '.navbar .nav-links a[href="#promotions"]'
+  );
+
+  selectNavigation(defaultNavLink);
+
+
+  // SELECT NAVIGATION WHEN CLICKED
+
+  navLinks.forEach((link) => {
+
+    link.addEventListener("click", () => {
+
+      selectNavigation(link);
+
+    });
+
+  });
+
+
+  // HOME ICON SELECTION
+
+  if (homeLink) {
+
+    homeLink.addEventListener("click", () => {
+
+      selectNavigation(homeLink);
+
+    });
+
+  }
+
   // TABLET AND MOBILE NAVIGATION
 if (menuToggle && navbar) {
 
