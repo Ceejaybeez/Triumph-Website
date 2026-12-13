@@ -372,10 +372,6 @@ h3,
 
 /* Hide the red search button */
 
-.search-form button {
-  display: none;
-}
-
 /* TABLET */
 
 @media (min-width: 601px) and (max-width: 900px) {
@@ -1260,32 +1256,6 @@ h3,
 }
 
 /* TRIUMPH OF ANYTOWN DEALER LOGO */
-
-.story-one .brand-inverse {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-
-  gap: 16px;
-  margin: 0 0 30px;
-
-  font-family: var(--body-font);
-  font-size: clamp(24px, 2.2vw, 42px);
-  font-weight: 400;
-  line-height: 1.2;
-  letter-spacing: 0;
-
-  color: #ffffff;
-}
-
-.story-one .brand-inverse .brand-mark,
-.story-one .brand-inverse .dealer-logo {
-  width: clamp(55px, 4.5vw, 85px) !important;
-  height: clamp(45px, 3.8vw, 72px) !important;
-
-  flex-shrink: 0;
-  object-fit: contain;
-}
 
 /* TRIUMPH OF ANYTOWN DEALER LOGO */
 
@@ -2350,7 +2320,7 @@ h3,
   .promotion {
     grid-template-columns: 1fr 42%;
   }
-  
+
   .promotion-copy {
     padding-inline: 30px;
   }
@@ -2603,8 +2573,6 @@ h3,
     animation-iteration-count: 1 !important;
   }
 }
-
-
 
 /* =========================
    TEAM STAFF CAROUSEL
@@ -3564,7 +3532,6 @@ h3,
   font-weight: 600 !important;
 }
 
-
 /* KEEP THE LINKS STATIONARY */
 
 .promotion .mini-links a,
@@ -3577,7 +3544,6 @@ h3,
 
   transform: none !important;
 }
-
 
 /* ARROW DEFAULT POSITION */
 
@@ -3608,13 +3574,11 @@ h3,
   animation: promotionArrowFloat 0.9s ease-in-out infinite;
 }
 
-
 /* ALLOW THE FLOATING ANIMATION */
 
 .promotion .mini-links a::after {
   translate: 0 0;
 }
-
 
 /* REDUCED MOTION ACCESSIBILITY */
 
@@ -3623,7 +3587,6 @@ h3,
     animation: none !important;
   }
 }
-
 
 /* REDUCED MOTION ACCESSIBILITY */
 
@@ -5151,9 +5114,6 @@ h3,
     display: none;
   }
 
-}
-@media (min-width: 601px) and (max-width: 900px) {
-
   /* PROMOTIONS AND EVENTS */
 
   .promotion {
@@ -5310,9 +5270,6 @@ h3,
     margin-top: 24px;
     gap: 20px;
   }
-
-}
-@media (min-width: 601px) and (max-width: 900px) {
 
   /* MEET OUR TEAM */
 
@@ -5532,9 +5489,6 @@ h3,
     font-size: 16px;
     font-weight: 400;
   }
-
-}
-@media (min-width: 601px) and (max-width: 900px) {
 
   /* FEATURED REVIEWS */
 
@@ -6928,7 +6882,6 @@ h3,
     background-repeat: no-repeat !important;
   }
 
-
   /* PROMOTIONS AND EVENTS */
 
   .promotion {
@@ -6950,7 +6903,6 @@ h3,
     overflow: hidden !important;
   }
 
-
  /* PROMOTION BACKGROUND */
 
 .promotion::before {
@@ -6969,13 +6921,11 @@ h3,
   background-repeat: no-repeat !important;
 }
 
-
   /* HIDE FOREGROUND MOTORCYCLE IMAGE */
 
   .promotion > img {
     display: none !important;
   }
-
 
   /* PROMOTION TEXT CONTAINER */
 
@@ -6992,13 +6942,11 @@ h3,
     text-align: left !important;
   }
 
-
   /* HIDE DON'T MISS OUT */
 
   .promotion .eyebrow {
     display: none !important;
   }
-
 
   /* PROMOTION HEADING */
 
@@ -7024,7 +6972,6 @@ h3,
   .promotion .promotion-copy h2 br {
     display: none !important;
   }
-
 
   /* PROMOTIONS AND EVENTS LINKS */
 
@@ -7068,7 +7015,6 @@ h3,
     margin-right: 1.5vw !important;
   }
 
-
   /* QUICK ACTIONS - STACK VERTICALLY */
 
   .quick-actions {
@@ -7085,7 +7031,6 @@ h3,
     padding: 0 !important;
     gap: 0 !important;
   }
-
 
   /* INDIVIDUAL QUICK ACTION BANNERS */
 
@@ -7113,13 +7058,11 @@ h3,
     border-radius: 0 !important;
   }
 
-
   /* TEST RIDE */
 
   .quick-actions .quick-action.red {
     background-color: #ed0035 !important;
   }
-
 
   /* PARTS AND ACCESSORIES */
 
@@ -7151,7 +7094,6 @@ h3,
     background: #ffffff !important;
   }
 
-
   /* FEATURED VEHICLES HEADING */
 
   .featured .section-heading {
@@ -7182,7 +7124,6 @@ h3,
     color: #000000 !important;
   }
 
-
   /* CAROUSEL CONTAINER */
 
   .featured .vehicle-carousel {
@@ -7201,7 +7142,6 @@ h3,
     width: 100% !important;
     gap: 0 !important;
   }
-
 
   /* ONE MOTORCYCLE PER SLIDE */
 
@@ -7230,7 +7170,6 @@ h3,
     text-align: center !important;
   }
 
-
   /* MOTORCYCLE IMAGE */
 
   .featured .vehicle-card > img {
@@ -7247,7 +7186,6 @@ h3,
     object-fit: cover !important;
     object-position: center !important;
   }
-
 
   /* VEHICLE INFORMATION */
 
@@ -7274,7 +7212,6 @@ h3,
     letter-spacing: 0 !important;
   }
 
-
   /* VIEW DETAILS BUTTON */
 
   .featured .vehicle-info > a {
@@ -7299,7 +7236,6 @@ h3,
     background: #ffffff !important;
     color: #252525 !important;
   }
-
 
   /* FEATURED CAROUSEL DOTS */
 
@@ -7336,7 +7272,6 @@ h3,
     background: #444444 !important;
   }
 
-
   /* ========================================
      MEET OUR TEAM
   ======================================== */
@@ -7361,7 +7296,6 @@ h3,
     background: #252525 !important;
   }
 
-
   /* TEAM TEXT CONTAINER */
 
   .team .team-copy {
@@ -7373,7 +7307,6 @@ h3,
 
     text-align: left !important;
   }
-
 
   /* MEET OUR TEAM HEADING */
 
@@ -7391,7 +7324,6 @@ h3,
 
     text-align: left !important;
   }
-
 
   /* MEET OUR STAFF BUTTON */
 
@@ -7418,7 +7350,6 @@ h3,
     color: #252525 !important;
   }
 
-
   /* TEAM CAROUSEL */
 
   .team .team-carousel {
@@ -7435,7 +7366,6 @@ h3,
     width: 100% !important;
     min-width: 0 !important;
   }
-
 
   /* TWO STAFF IMAGES PER GROUP */
 
@@ -7460,7 +7390,6 @@ h3,
     margin: 0 !important;
     padding: 0 !important;
   }
-
 
   /* CIRCULAR STAFF IMAGES */
 
@@ -7490,7 +7419,6 @@ h3,
     width: 15vw !important;
     height: 13vw !important;
   }
-
 
   /* LEFT AND RIGHT ARROWS */
 
@@ -7525,7 +7453,6 @@ h3,
   .team .team-next {
     right: 8vw !important;
   }
-
 
   /* TEAM CAROUSEL DOTS */
 
@@ -7602,7 +7529,6 @@ h3,
     box-sizing: border-box !important;
   }
 
-
   /* REMOVE THE RECTANGULAR TEXT BACKGROUND */
 
   .story-one .story-content,
@@ -7628,7 +7554,6 @@ h3,
     text-align: center !important;
     color: #ffffff !important;
   }
-
 
   /* ========================================
      CENTERED DEALER LOGO
@@ -7666,7 +7591,6 @@ h3,
     flex-shrink: 0 !important;
   }
 
-
   /* ========================================
      STORY HEADINGS
   ======================================== */
@@ -7696,7 +7620,6 @@ h3,
     text-transform: none !important;
   }
 
-
   /* ========================================
      STORY PARAGRAPHS
   ======================================== */
@@ -7723,7 +7646,6 @@ h3,
     -webkit-line-clamp: unset !important;
   }
 
-
   /* LIMIT THE FIRST STORY TO MATCH THE DESIGN */
 
   .story-one .story-content p {
@@ -7732,7 +7654,6 @@ h3,
     -webkit-line-clamp: 15 !important;
     overflow: hidden !important;
   }
-
 
   /* ========================================
      OUR STORY AND LOCATIONS LINKS
@@ -7768,7 +7689,6 @@ h3,
       rgba(255, 255, 255, 0.65) !important;
   }
 
-
   /* RED ARROW */
 
   .story-one .text-link::after,
@@ -7795,7 +7715,6 @@ h3,
 
     transform: none !important;
   }
-
 
   /* ========================================
      THE STORY - ADDITIONAL SPACING
@@ -7861,7 +7780,6 @@ h3,
     transform: none !important;
   }
 
-
   /* ========================================
      FEATURED REVIEWS SECTION
   ======================================== */
@@ -7880,7 +7798,6 @@ h3,
 
     box-sizing: border-box !important;
   }
-
 
   /* FEATURED REVIEWS HEADING */
 
@@ -7908,7 +7825,6 @@ h3,
     color: #000000 !important;
   }
 
-
   /* ========================================
      REVIEW CAROUSEL
   ======================================== */
@@ -7934,7 +7850,6 @@ h3,
     touch-action: pan-y;
   }
 
-
   /* ONE REVIEW PER SLIDE */
 
   .reviews .review-carousel .review-grid {
@@ -7951,7 +7866,6 @@ h3,
 
     gap: var(--review-gap) !important;
   }
-
 
   /* REVIEW CARD */
 
@@ -7978,7 +7892,6 @@ h3,
     text-align: left !important;
   }
 
-
   /* ========================================
      REVIEW PROFILE
   ======================================== */
@@ -7992,7 +7905,6 @@ h3,
     margin: 0 0 1.5vw !important;
     padding: 0 !important;
   }
-
 
   /* PROFILE CIRCLE */
 
@@ -8009,7 +7921,6 @@ h3,
     border-radius: 50% !important;
   }
 
-
   /* REVIEWER NAME */
 
   .reviews .review-card .review-top strong {
@@ -8021,7 +7932,6 @@ h3,
     color: #151515 !important;
   }
 
-
   /* REVIEW DATE */
 
   .reviews .review-card .review-profile time {
@@ -8031,7 +7941,6 @@ h3,
 
     color: #888888 !important;
   }
-
 
   /* GOOGLE ICON */
 
@@ -8043,7 +7952,6 @@ h3,
 
     object-fit: contain !important;
   }
-
 
   /* ========================================
      REVIEW STARS
@@ -8058,7 +7966,6 @@ h3,
     letter-spacing: 0.5px !important;
     color: #fbbc04 !important;
   }
-
 
   /* REVIEW PARAGRAPH */
 
@@ -8076,7 +7983,6 @@ h3,
     color: #333333 !important;
   }
 
-
   /* READ MORE */
 
   .reviews .review-card .review-more {
@@ -8090,7 +7996,6 @@ h3,
     color: #888888 !important;
   }
 
-
   /* ========================================
      HIDE REVIEW NAVIGATION ARROWS
   ======================================== */
@@ -8100,7 +8005,6 @@ h3,
     visibility: hidden !important;
     opacity: 0 !important;
   }
-
 
   /* ========================================
      MOBILE REVIEW CAROUSEL DOTS
@@ -8283,7 +8187,6 @@ h3,
     display: none !important;
   }
 
-
   /* ========================================
      DARK FOOTER MAIN LAYOUT
   ======================================== */
@@ -8301,7 +8204,6 @@ h3,
 
     background: #252525 !important;
   }
-
 
   /* ========================================
      DEALER INFORMATION
@@ -8431,7 +8333,6 @@ h3,
     color: var(--red) !important;
   }
 
-
   /* ========================================
      SALES HOURS AND SERVICE HOURS
   ======================================== */
@@ -8549,7 +8450,6 @@ h3,
     box-sizing: border-box !important;
   }
 
-
   /* QUICK LINKS, SERVICE DEPT., DEALER INFO */
 
   .footer .footer-white > div:not(.socials) {
@@ -8563,7 +8463,6 @@ h3,
     padding: 0 !important;
     gap: 0 !important;
   }
-
 
   /* RED SECTION HEADINGS */
 
@@ -8581,7 +8480,6 @@ h3,
 
     color: var(--red) !important;
   }
-
 
   /* FOOTER TEXT LINKS */
 
@@ -8603,7 +8501,6 @@ h3,
     text-decoration: none !important;
   }
 
-
   /* ========================================
      SOCIAL MEDIA AND GRAY DIVIDER
   ======================================== */
@@ -8623,7 +8520,6 @@ h3,
 
     border-top: 1px solid #cccccc !important;
   }
-
 
   /* RED SOCIAL MEDIA CIRCLES */
 
@@ -8645,7 +8541,6 @@ h3,
     color: #ffffff !important;
   }
 
-
   /* SOCIAL MEDIA ICON SIZE */
 
   .footer .footer-white .socials a svg {
@@ -8656,7 +8551,6 @@ h3,
 
     color: #ffffff !important;
   }
-
 
   /* ========================================
      BOTTOM COPYRIGHT FOOTER
@@ -8683,7 +8577,6 @@ h3,
     text-align: center !important;
   }
 
-
   /* COPYRIGHT AND PIXEL MOTION CONTAINER */
 
   .footer .footer-bottom-brand {
@@ -8701,7 +8594,6 @@ h3,
 
     text-align: center !important;
   }
-
 
   /* COPYRIGHT TEXT */
 
@@ -8724,7 +8616,6 @@ h3,
     color: #ffffff !important;
   }
 
-
   /* PIXEL MOTION LOGO */
 
   .footer .footer-bottom-logo {
@@ -8739,7 +8630,6 @@ h3,
 
     object-fit: contain !important;
   }
-
 
   /* ========================================
      PRIVACY AND SITE MAP
@@ -8776,7 +8666,6 @@ h3,
   .footer .footer-bottom-links span {
     color: var(--red) !important;
   }
-
 
   /* ========================================
      DISCLAIMER
@@ -8819,14 +8708,12 @@ h3,
     color 0.25s ease;
 }
 
-
 /* SELECTED NAVIGATION LINK */
 
 .navbar .nav-links a.nav-selected {
   background: var(--red) !important;
   color: #ffffff !important;
 }
-
 
 /* HOME ICON DEFAULT */
 
@@ -8844,13 +8731,11 @@ h3,
   transition: fill 0.25s ease;
 }
 
-
 /* HOME ICON SELECTED */
 
 .navbar .home-link.nav-selected {
   color: var(--red) !important;
 }
-
 
 /* DESKTOP AND DEVICES WITH MOUSE HOVER */
 
@@ -8878,7 +8763,6 @@ h3,
   }
 
 }
-
 
 /* TOUCHSCREEN PRESS EFFECT */
 
@@ -8936,7 +8820,6 @@ h3,
   .navbar .home-link:hover {
     color: var(--red) !important;
   }
-
 
   /* ========================================
      HERO ACTION BUTTONS
@@ -9006,7 +8889,6 @@ h3,
   border-bottom-color: rgba(255, 255, 255, 0.65) !important;
 }
 
-
 /* RED ARROW DEFAULT POSITION */
 
 .story-one .text-link::after,
@@ -9020,7 +8902,6 @@ h3,
   transition: translate 0.3s ease !important;
 }
 
-
 /* MOVE ARROW WITHOUT PASSING THE UNDERLINE */
 
 .story-one .text-link:hover::after,
@@ -9033,7 +8914,6 @@ h3,
 
   color: var(--red) !important;
 }
-
 
 /* REDUCED MOTION ACCESSIBILITY */
 
@@ -9062,7 +8942,6 @@ h3,
   transform: none !important;
 }
 
-
 /* PRIVACY AND SITE MAP DEFAULT */
 
 .footer .footer-bottom-links a {
@@ -9072,7 +8951,6 @@ h3,
 
   transition: color 0.3s ease !important;
 }
-
 
 /* PRIVACY AND SITE MAP HOVER */
 
@@ -9133,7 +9011,6 @@ h3,
     border-color 0.3s ease !important;
 }
 
-
 /* SUBMIT BUTTON HOVER */
 
 .newsletter button[type="submit"]:hover,
@@ -9163,7 +9040,6 @@ h3,
   background: var(--red) !important;
   color: #ffffff !important;
 }
-
 
 /* HOVER ANIMATIONS */
 
@@ -9203,7 +9079,6 @@ h3,
   transition: border-bottom-color 0.3s ease !important;
 }
 
-
 /* DEFAULT ARROW */
 
 .promotion .mini-links a::after {
@@ -9220,7 +9095,6 @@ h3,
     border-color 0.3s ease !important;
 }
 
-
 /* RED UNDERLINE WHEN HOVERED */
 
 .promotion .mini-links a:hover,
@@ -9231,7 +9105,6 @@ h3,
 
   transform: none !important;
 }
-
 
 /* ARROW TURNS RED WITHOUT MOVEMENT */
 
@@ -9245,7 +9118,6 @@ h3,
 
   animation: none !important;
 }
-
 
 /* REDUCED MOTION ACCESSIBILITY */
 
@@ -9272,7 +9144,6 @@ h3,
 
 }
 
-
 /* MOBILE MODE */
 
 @media (max-width: 600px) {
@@ -9286,6 +9157,76 @@ h3,
 
     line-height: 1.1 !important;
     color: #ffffff !important;
+  }
+
+}
+/* NAVIGATION HOVER AND CLICK BEHAVIOR */
+
+.navbar .nav-links a:not([href="#promotions"]),
+.navbar .nav-links a:not([href="#promotions"]).active,
+.navbar .nav-links a:not([href="#promotions"]).nav-selected {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+/* Red background only when hovering */
+@media (hover: hover) and (pointer: fine) {
+  .navbar .nav-links a:not([href="#promotions"]):hover {
+    background: var(--red) !important;
+    color: #ffffff !important;
+  }
+}
+/* VALUE YOUR TRADE - ICON ONLY HOVER ANIMATION */
+
+.contact-bottom .trade-button,
+.contact-bottom .trade-button:hover,
+.contact-bottom .trade-button:focus-visible,
+.contact-bottom .trade-button:active {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  color: var(--red) !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+/* Arrow icon animation */
+.contact-bottom .trade-button svg {
+  transition: transform 0.4s ease !important;
+  transform: rotate(0deg);
+}
+
+/* Rotate only the arrow icon */
+.contact-bottom .trade-button:hover svg {
+  transform: rotate(180deg) !important;
+}
+/* ==============================
+   MOBILE ONLY IMAGE BANNER
+============================== */
+
+/* Hide on desktop and tablet */
+.mobile-image-banner {
+  display: none;
+}
+
+/* Show only on mobile */
+@media (max-width: 600px) {
+
+  .mobile-image-banner {
+    display: block;
+    width: 100%;
+    height: 57vw;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .mobile-image-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
   }
 
 }
