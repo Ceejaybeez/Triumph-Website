@@ -3597,20 +3597,6 @@ h3,
   flex-shrink: 0 !important;
 }
 
-
-/* FLOATING ARROW ANIMATION */
-
-@keyframes promotionArrowFloat {
-  0%, 100% {
-    translate: 0 0;
-  }
-
-  50% {
-    translate: 10px 0;
-  }
-}
-
-
 /* FLOAT AND TURN RED WHEN HOVERED */
 
 .promotion .mini-links a:hover::after,
@@ -8918,11 +8904,10 @@ h3,
   /* Remove selected red background while
      hovering over another navigation link */
 
-  .navbar:has(.nav-links a:hover)
-  .nav-links a.nav-selected:not(:hover) {
-    background: transparent !important;
-    color: #ffffff !important;
-  }
+  .navbar:has(.home-link:hover)
+.nav-links a.nav-selected {
+  background: transparent !important;
+}
 
   /* Hovered navigation button becomes red */
 
@@ -8969,14 +8954,6 @@ h3,
   .hero-actions .button-glass {
     background: rgba(255, 255, 255, 0.30) !important;
     color: #ffffff !important;
-  }
-
-  /* Shop New becomes translucent when
-     hovering over another hero button */
-
-  .hero-actions:has(.button-glass:hover)
-  .button-red {
-    background: rgba(255, 255, 255, 0.30) !important;
   }
 
   /* Hovered hero button becomes red */
@@ -9038,13 +9015,13 @@ h3,
 
   color: var(--red) !important;
 
-  translate: 0 0 !important;
+  translate: -4px 0 !important;
 
   transition: translate 0.3s ease !important;
 }
 
 
-/* MOVE ONLY THE ARROW WHEN HOVERED */
+/* MOVE ARROW WITHOUT PASSING THE UNDERLINE */
 
 .story-one .text-link:hover::after,
 .story-two .text-link:hover::after,
@@ -9052,7 +9029,7 @@ h3,
 .story-two .text-link:focus-visible::after,
 .story-one .text-link:active::after,
 .story-two .text-link:active::after {
-  translate: 10px 0 !important;
+  translate: 0 0 !important;
 
   color: var(--red) !important;
 }
@@ -9167,4 +9144,148 @@ h3,
   border-color: #ffffff !important;
 
   transform: none !important;
+}
+/* ========================================
+   KEEP DEFAULT RED BUTTONS
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* AMAZING DEALS DEFAULT RED */
+
+.navbar .nav-links a[href="#promotions"] {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+/* SHOP NEW DEFAULT RED */
+
+.hero-actions .button-red {
+  background: var(--red) !important;
+  color: #ffffff !important;
+}
+
+
+/* HOVER ANIMATIONS */
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* Amazing Deals becomes transparent
+     only when directly hovered */
+
+  .navbar .nav-links a[href="#promotions"]:hover {
+    background: transparent !important;
+    color: #ffffff !important;
+  }
+
+  /* Shop New becomes translucent
+     only when directly hovered */
+
+  .hero-actions .button-red:hover {
+    background: rgba(255, 255, 255, 0.30) !important;
+    color: #ffffff !important;
+  }
+
+}
+/* ========================================
+   PROMOTIONS AND EVENTS HOVER ANIMATION
+   DESKTOP, TABLET AND MOBILE
+======================================== */
+
+/* DEFAULT TEXT AND UNDERLINE */
+
+.promotion .mini-links a {
+  color: #ffffff !important;
+  border-bottom-color: rgba(255, 255, 255, 0.6) !important;
+
+  transform: none !important;
+  animation: none !important;
+
+  transition: border-bottom-color 0.3s ease !important;
+}
+
+
+/* DEFAULT ARROW */
+
+.promotion .mini-links a::after {
+  border-top-color: #ffffff !important;
+  border-right-color: #ffffff !important;
+
+  transform: rotate(45deg) !important;
+  translate: 0 0 !important;
+
+  animation: none !important;
+
+  transition:
+    translate 0.3s ease,
+    border-color 0.3s ease !important;
+}
+
+
+/* RED UNDERLINE WHEN HOVERED */
+
+.promotion .mini-links a:hover,
+.promotion .mini-links a:focus-visible,
+.promotion .mini-links a:active {
+  color: #ffffff !important;
+  border-bottom-color: var(--red) !important;
+
+  transform: none !important;
+}
+
+
+/* ARROW TURNS RED WITHOUT MOVEMENT */
+
+.promotion .mini-links a:hover::after,
+.promotion .mini-links a:focus-visible::after,
+.promotion .mini-links a:active::after {
+  border-top-color: var(--red) !important;
+  border-right-color: var(--red) !important;
+
+  translate: 0 0 !important;
+
+  animation: none !important;
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .promotion .mini-links a::after {
+    translate: 0 0 !important;
+    transition: none !important;
+  }
+
+}
+/* ========================================
+   PROMOTIONS HEADING - TABLET AND MOBILE
+======================================== */
+
+/* TABLET MODE */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .promotion .promotion-copy h2 {
+    font-family: "Teko", sans-serif !important;
+    font-weight: 600 !important;
+  }
+
+}
+
+
+/* MOBILE MODE */
+
+@media (max-width: 600px) {
+
+  .promotion .promotion-copy h2 {
+    font-family: "Teko" !important;
+    font-weight: 600 !important;
+
+    width: 82% !important;
+    max-width: 82% !important;
+
+    line-height: 1.1 !important;
+    color: #ffffff !important;
+  }
+
 }
