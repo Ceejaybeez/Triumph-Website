@@ -441,7 +441,7 @@
 
 /* TABLET MODE */
 
-@media (min-width: 601px) and (max-width: 900px) {
+@media (min-width: 601px) and (width < 901px) {
 
   .promotion .promotion-copy h2 {
     font-family: "Teko", sans-serif !important;
@@ -452,7 +452,7 @@
 
 /* MOBILE MODE */
 
-@media (max-width: 600px) {
+@media (width < 601px) {
 
   .promotion .promotion-copy h2 {
     font-family: "Teko" !important;

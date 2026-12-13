@@ -44,7 +44,7 @@
 }
 
 /* TABLET */
-@media (min-width: 601px) and (max-width: 900px) {
+@media (min-width: 601px) and (width < 901px) {
 
   .top-contact {
     width: 420px;
@@ -236,7 +236,7 @@
 }
 /* TABLET HEADER */
 
-@media (min-width: 601px) and (max-width: 900px) {
+@media (min-width: 601px) and (width < 901px) {
 
   .topbar .brand {
     font-size: 21px;
@@ -282,7 +282,7 @@
 
 /* MOBILE HEADER */
 
-@media (max-width: 600px) {
+@media (width < 601px) {
 
   .topbar .brand {
     font-size: 17px;
@@ -439,12 +439,7 @@
 
 /* TABLET */
 
-@media (min-width: 601px) and (max-width: 900px) {
-
-  .promotion {
-    padding-inline: 6%;
-    grid-template-columns: 46% 54%;
-  }
+@media (min-width: 601px) and (width < 901px) {
 
   .promotion-copy {
     padding: 25px 20px 25px 0;
@@ -496,27 +491,6 @@
 }
 /* QUICK ACTIONS RESPONSIVE HEIGHT */
 
-.quick-actions,
-.quick-actions .quick-action {
-  height: clamp(160px, 15.6vw, 300px);
-}
-
 /* TABLET */
 
-@media (max-width: 900px) {
-
-  .quick-actions,
-  .quick-actions .quick-action {
-    height: 140px;
-  }
-}
-
 /* MOBILE */
-
-@media (max-width: 600px) {
-
-  .quick-actions,
-  .quick-actions .quick-action {
-    height: 95px;
-  }
-}

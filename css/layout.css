@@ -1,0 +1,632 @@
+/* The default layout is for phones. Wider viewports add space and columns. */
+
+html {
+  scroll-padding-top: 40px;
+}
+
+body {
+  font-size: 13px;
+}
+
+.section-wrap {
+  width: calc(100% - 32px);
+}
+
+/* Header and navigation */
+
+.topbar {
+  height: 40px;
+  min-height: 40px;
+  justify-content: center;
+  padding: 0;
+  gap: 0;
+}
+
+.topbar .top-contact,
+.navbar .home-link {
+  display: none;
+}
+
+.mobile-header-actions {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #000;
+  transform: translateY(-50%);
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  height: 40px;
+  min-height: 40px;
+  z-index: 40;
+  gap: 5px;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.navbar .menu-toggle {
+  position: absolute;
+  top: 0;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #000;
+  font-size: 27px;
+  pointer-events: auto;
+}
+
+.navbar .nav-links {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  flex-direction: column;
+  align-items: stretch;
+  background: var(--charcoal);
+  pointer-events: auto;
+}
+
+.navbar.menu-visible .nav-links {
+  display: flex;
+}
+
+/* Hero, categories and promotions */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88vw;
+}
+
+.hero .hero-content {
+  width: 90%;
+  margin: 0 auto;
+  padding: 28px 0 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero .hero-subtitle {
+  display: none;
+}
+
+.hero .hero-actions {
+  margin: 0 0 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 6px;
+}
+
+.hero .search-form {
+  min-height: 46px;
+  padding: 10px 25px;
+  gap: 24px;
+}
+
+.categories.section-wrap {
+  width: calc(100% - 24px);
+  padding: 25px 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 12px;
+}
+
+.mobile-image-banner {
+  display: block;
+  width: 100%;
+  height: 57vw;
+  overflow: hidden;
+}
+
+.mobile-image-banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.wide-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  height: 33vw;
+}
+
+.promotion {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 0;
+  height: 75vw;
+  margin-block: 0;
+  padding: 0;
+}
+
+.promotion > img,
+.promotion .eyebrow {
+  display: none;
+}
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  height: auto;
+}
+
+.quick-actions .quick-action {
+  width: 100%;
+  height: 39vw;
+}
+
+/* Featured vehicles, location and reviews */
+
+.featured.section-wrap {
+  width: 100%;
+  padding: 8.5vw 0 9vw;
+}
+
+.vehicle-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.featured .vehicle-page {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+.featured .vehicle-page > .vehicle-card:not(:first-child) {
+  display: none;
+}
+
+#location.map-section {
+  height: 95vw;
+  overflow: hidden;
+}
+
+#location.map-section > iframe {
+  height: 100%;
+}
+
+.review-carousel .review-grid {
+  --visible-reviews: 1;
+  --review-gap: 12px;
+}
+
+.reviews.section-wrap {
+  padding: 4.5vw 3.5vw 2.5vw;
+}
+
+.reviews .review-tablet-dots {
+  display: flex;
+}
+
+/* Newsletter and footer */
+
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 69vw;
+  padding: 9.5vw 7.5vw;
+  gap: 0;
+}
+
+.newsletter form {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7.5vw;
+}
+
+.footer .footer-main {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+}
+
+.footer .footer-white {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  grid-column: 1 / -1;
+  min-height: 187vw;
+  padding: 14vw 7vw 18vw;
+}
+
+.footer .footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 89vw;
+  padding: 12vw 5vw 11vw;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "brand"
+    "links"
+    "disclaimer";
+}
+
+@media (min-width: 361px) {
+  .mobile-header-actions {
+    right: 10px;
+    gap: 9px;
+  }
+}
+
+@media (min-width: 601px) {
+  html {
+    scroll-padding-top: 85px;
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  .section-wrap {
+    width: min(var(--content-width), calc(100% - 64px));
+  }
+
+  .topbar {
+    height: 83px;
+    min-height: 64px;
+    justify-content: space-between;
+    padding: 10px 5.6%;
+    gap: 15px;
+  }
+
+  .topbar .top-contact {
+    display: flex;
+  }
+
+  .mobile-header-actions,
+  .mobile-image-banner {
+    display: none;
+  }
+
+  .navbar {
+    position: relative;
+    top: auto;
+    left: auto;
+    height: 30px;
+    min-height: 30px;
+    padding: 0 5.6%;
+    justify-content: flex-end;
+    background: var(--charcoal);
+    pointer-events: auto;
+  }
+
+  .navbar .menu-toggle {
+    position: static;
+    width: 25px;
+    height: 30px;
+    color: var(--white);
+    font-size: 16px;
+  }
+
+  .navbar .nav-links {
+    top: 100%;
+    right: 0;
+    padding: 10px 5.6%;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .hero {
+    display: grid;
+    justify-content: normal;
+    min-height: 33.6vw;
+  }
+
+  .hero .hero-content {
+    display: block;
+    flex-direction: row;
+    width: 89%;
+    margin: 0;
+    padding: 30px 0;
+  }
+
+  .hero .hero-actions,
+  .categories.section-wrap {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero .hero-actions {
+    margin: 9px 0 0;
+    gap: 8px;
+  }
+
+  .hero .search-form {
+    min-height: 38px;
+    padding: 5px 27px;
+    gap: 28px;
+  }
+
+  .categories.section-wrap {
+    width: 89%;
+    padding: 20px 0 25px;
+    gap: 25px 20px;
+  }
+
+  .wide-placeholder {
+    display: grid;
+    justify-content: normal;
+    height: 32.5vw;
+  }
+
+  .promotion {
+    display: grid;
+    grid-template-columns: minmax(0, 47.2%) minmax(0, 52.8%);
+    justify-content: normal;
+    height: auto;
+    margin-block: 7vw 12.5vw;
+  }
+
+  .promotion > img,
+  .promotion .eyebrow {
+    display: block;
+  }
+
+  .quick-actions {
+    display: flex;
+    grid-template-columns: none;
+  }
+
+  .quick-actions,
+  .quick-actions .quick-action {
+    height: 21vw;
+  }
+
+  .featured.section-wrap {
+    width: 89%;
+    padding: 28px 0 30px;
+  }
+
+  .quick-actions .quick-action {
+    width: 50%;
+  }
+
+  .featured .vehicle-page {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .featured .vehicle-page > .vehicle-card:not(:first-child):not([hidden]) {
+    display: block;
+  }
+
+  .featured .vehicle-page > .vehicle-card:nth-child(n + 4):not([hidden]) {
+    display: none;
+  }
+
+  #location.map-section {
+    height: auto;
+  }
+
+  #location.map-section > iframe {
+    height: 31.5vw;
+  }
+
+  .review-carousel .review-grid {
+    --visible-reviews: 3;
+    --review-gap: 13px;
+  }
+
+  .reviews.section-wrap {
+    padding: 20px 5.8% 18px;
+  }
+
+  .newsletter {
+    display: grid;
+    grid-template-columns: 1fr;
+    flex-direction: row;
+    align-items: center;
+    justify-content: normal;
+    min-height: 22.3vw;
+    padding: 35px 5.8%;
+    gap: 10px;
+  }
+
+  .newsletter form {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 13px;
+  }
+
+  .footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer .footer-white {
+    display: grid;
+    grid-template-columns: 32% 35% 1fr;
+    flex-direction: row;
+    align-items: normal;
+    min-height: 58.7vw;
+    padding: 6vw 5.8% 10vw;
+  }
+
+  .footer .footer-bottom {
+    display: grid;
+    flex-direction: row;
+    align-items: start;
+    justify-content: normal;
+    min-height: 24vw;
+    padding: 5.5vw 4.8% 4.5vw;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand links"
+      "disclaimer disclaimer";
+  }
+}
+
+@media (min-width: 901px) {
+  .topbar {
+    min-height: auto;
+    padding: 0 9%;
+    gap: 30px;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 83px;
+    left: 0;
+    height: auto;
+    min-height: 70px;
+    padding: 0;
+    gap: 25px;
+    justify-content: center;
+    background: transparent;
+    z-index: 20;
+  }
+
+  .navbar .home-link,
+  .navbar .nav-links {
+    display: flex;
+  }
+
+  .navbar .nav-links {
+    position: static;
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .navbar .menu-toggle {
+    display: none;
+  }
+
+  .hero {
+    min-height: 0;
+    height: 30.2vw;
+  }
+
+  .hero .hero-content {
+    width: 81%;
+    padding: 65px 0 0;
+  }
+
+  .hero .hero-actions {
+    margin-top: 20px;
+    gap: 16px;
+  }
+
+  .hero .search-form {
+    min-height: clamp(44px, 3.4vw, 65px);
+    padding: 8px 28px;
+  }
+
+  .hero .hero-subtitle {
+    display: block;
+  }
+
+  .categories.section-wrap {
+    width: 86%;
+    padding: 4.5vw 0;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .wide-placeholder {
+    min-height: 350px;
+    height: auto;
+  }
+
+  .promotion {
+    min-height: 320px;
+    grid-template-columns: minmax(0, 43%) minmax(0, 57%);
+    margin-block: 48px;
+    padding-inline: max(32px, 13.8%);
+  }
+
+  .quick-actions,
+  .quick-actions .quick-action {
+    height: clamp(160px, 15.6vw, 300px);
+  }
+
+  .featured.section-wrap {
+    width: 94%;
+    max-width: 1800px;
+    padding: 42px 0 25px;
+  }
+
+  .quick-actions .quick-action {
+    width: auto;
+  }
+
+  .vehicle-grid,
+  .featured .vehicle-page {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .featured .vehicle-page {
+    gap: 0;
+  }
+
+  .featured .vehicle-page > .vehicle-card:nth-child(n + 4):not([hidden]) {
+    display: block;
+  }
+
+  #location.map-section {
+    overflow: visible;
+  }
+
+  #location.map-section > iframe {
+    height: 360px;
+  }
+
+  .review-carousel .review-grid {
+    --visible-reviews: 5;
+    --review-gap: 1.4vw;
+  }
+
+  .reviews.section-wrap {
+    padding: 2.2vw 6.7% 3.2vw;
+  }
+
+  .reviews .review-tablet-dots {
+    display: none;
+  }
+
+  .newsletter {
+    grid-template-columns: 23% minmax(0, 1fr);
+    min-height: 15.7vw;
+    padding: 3vw 6.7%;
+    gap: 3vw;
+  }
+
+  .newsletter form {
+    gap: 3.7vw;
+  }
+
+  .footer .footer-main {
+    grid-template-columns: 25% 25% 50%;
+    min-height: 36.3vw;
+  }
+
+  .footer .footer-white {
+    grid-column: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    min-height: auto;
+    padding: 3.1vw 1.8vw;
+  }
+
+  .footer .footer-bottom {
+    min-height: 13.2vw;
+    padding: 1.6vw 6.5% 2.5vw;
+  }
+}

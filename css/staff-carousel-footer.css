@@ -8,29 +8,22 @@
   max-width: none;
   min-width: 0;
 
-  margin: 0;
-  padding: 0 3.6vw;
-
   text-align: center;
 }
 
 .team-slides {
   width: 100%;
   overflow: hidden;
-  padding: 8px 5px;
 }
 
 /* STAFF GROUPS */
 
 .team-group {
   display: none;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: center;
-  gap: 2.3vw;
 }
 
 .team-group.active {
-  display: grid;
+  display: flex;
   animation: staffSlideIn 0.55s ease both;
 }
 
@@ -49,9 +42,6 @@
 }
 
 .team-slide {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   text-align: center;
   min-width: 0;
 }
@@ -62,7 +52,6 @@
   position: relative;
 
   width: 100%;
-  max-width: 240px;
   height: auto;
   aspect-ratio: 1 / 1;
 
@@ -87,12 +76,10 @@
 
 .team-slide strong {
   font-family: var(--body-font);
-  font-size: 13px;
 }
 
 .team-slide small {
   color: #bbb;
-  font-size: 11px;
 }
 
 /* STAFF HOVER ANIMATION */
@@ -101,7 +88,6 @@
 
   .team-slide:hover .avatar {
     transform: scale(1.05);
-    background-color: #eeeeee;
     box-shadow: 0 5px 15px rgba(0,0,0,.25);
   }
 }
@@ -111,24 +97,18 @@
 .team-carousel .team-arrow {
   position: absolute;
 
-  top: calc((100% - 43px) / 2);
   transform: translateY(-50%);
 
-  width: 18px;
-  height: 18px;
   padding: 0;
 
-  display: grid;
   place-items: center;
 
   border: none;
   border-radius: 50%;
 
   background-color: #cccccc;
-  color: #555555;
 
   font-family: var(--body-font);
-  font-size: 16px;
   font-weight: 400;
   line-height: 1;
 
@@ -141,55 +121,21 @@
     transform 0.25s ease;
 }
 
-.team-prev {
-  left: 0;
-}
-
-.team-next {
-  right: 0;
-}
-
-/* ARROW HOVER */
-
-@media (hover: hover) and (pointer: fine) {
-
-  .team-carousel .team-arrow:hover {
-    background-color: var(--red);
-    color: #ffffff;
-
-    transform: translateY(-50%) scale(1.2);
-  }
-}
-
-.team-carousel .team-arrow:active {
-  transform: translateY(-50%) scale(0.85);
-}
-
 /* CAROUSEL DOTS */
 
 .team-carousel-dots {
   width: 100%;
-  margin-top: 20px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  gap: 0;
 }
 
 .team-dot,
 .team-dot.active {
   position: relative;
 
-  width: 23px;
-  height: 23px;
   padding: 0;
 
   border: none;
   border-radius: 50%;
 
-  background: transparent;
   cursor: pointer;
 }
 
@@ -234,7 +180,6 @@
 }
 
 .footer-bottom {
-    grid-template-columns: 1fr auto;
     gap: 20px;
   }
 
@@ -295,20 +240,8 @@
 
 .footer-bottom {
     width: 100%;
-    min-height: 155px;
     box-sizing: border-box;
 
-    padding: 14px 6.1% 15px !important;
-
-    display: grid !important;
-
-    grid-template-columns: 1fr auto !important;
-
-    grid-template-areas:
-        "brand links"
-        "disclaimer disclaimer" !important;
-
-    align-items: start !important;
     row-gap: 48px !important;
 }
 
@@ -387,18 +320,11 @@
 
 /* MOBILE */
 
-@media (max-width: 600px) {
+@media (width < 601px) {
 
     .footer-bottom {
-        grid-template-columns: 1fr !important;
-
-        grid-template-areas:
-            "brand"
-            "links"
-            "disclaimer" !important;
 
         justify-items: center !important;
-        padding: 20px !important;
         row-gap: 22px !important;
     }
 
@@ -430,14 +356,10 @@
   left: 0;
   width: 100%;
 
-  font-family: var(--body-font);
-  font-size: clamp(10px, 1.05vw, 19px);
-  font-weight: 600;
   line-height: 1.2;
   letter-spacing: 0;
 
   text-align: center;
-  color: #888888;
 
   z-index: 2;
 }
@@ -544,11 +466,6 @@
 }
 /* HERO BUTTON DESIGN */
 
-.hero-actions {
-  margin-top: 18px;
-  gap: 14px;
-}
-
 .hero-actions .button {
   font-family: Arial, sans-serif;
   font-size: 12px;
@@ -566,9 +483,6 @@
 /* HERO SEARCH BAR */
 
 .search-form {
-  min-height: 38px;
-  padding: 5px 24px;
-  gap: 20px;
   border-radius: 0;
 }
 
@@ -589,16 +503,7 @@
 /* HERO RESPONSIVE ADJUSTMENTS */
 
 /* TABLET */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  .hero {
-    min-height: 360px;
-  }
-
-  .hero-content {
-    width: 88%;
-    padding: 65px 0 25px;
-  }
+@media (min-width: 601px) and (width < 901px) {
 
   .hero-content h2 {
     font-size: 32px;
@@ -613,4 +518,3 @@
     font-size: 11px;
   }
 }
-

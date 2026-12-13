@@ -3,7 +3,7 @@
    MOBILE ONLY - 600px AND BELOW
 ======================================== */
 
-@media (max-width: 600px) {
+@media (width < 601px) {
 
   /* ========================================
      GOOGLE MAPS
@@ -15,13 +15,11 @@
     width: 100% !important;
     max-width: none !important;
 
-    height: 95vw !important;
     min-height: 0 !important;
 
     margin: 0 !important;
     padding: 0 !important;
 
-    overflow: hidden !important;
   }
 
   .map-section iframe {
@@ -30,7 +28,6 @@
     display: block !important;
 
     width: 100% !important;
-    height: 100% !important;
     min-height: 0 !important;
 
     margin: 0 !important;
@@ -52,7 +49,6 @@
     min-height: 0 !important;
 
     margin: 0 !important;
-    padding: 4.5vw 3.5vw 2.5vw !important;
 
     background: #ffffff !important;
 
@@ -113,8 +109,6 @@
   /* ONE REVIEW PER SLIDE */
 
   .reviews .review-carousel .review-grid {
-    --visible-reviews: 1 !important;
-    --review-gap: 12px !important;
 
     display: flex !important;
     align-items: flex-start !important;
@@ -274,7 +268,6 @@
   ======================================== */
 
   .reviews .review-tablet-dots {
-    display: flex !important;
     visibility: visible !important;
     opacity: 1 !important;
 

@@ -17,7 +17,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 85px;
 }
 
 body {
@@ -25,7 +24,6 @@ body {
   color: var(--charcoal);
   background: var(--white);
   font-family: var(--body-font);
-  font-size: 14px;
   line-height: 1.6;
 }
 
@@ -61,7 +59,6 @@ input:focus-visible {
 }
 
 .section-wrap {
-  width: min(var(--content-width), calc(100% - 64px));
   margin-inline: auto;
 }
 

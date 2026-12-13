@@ -1,4 +1,4 @@
-/* Keep imports in cascade order. Later files override earlier layouts. */
+/* Component styles and targeted variants load before the shared mobile-first layout. */
 @import "./base.css";
 @import "./header-hero-search.css";
 @import "./categories-promotions-vehicles.css";
@@ -20,3 +20,4 @@
 @import "./mobile-newsletter-footer.css";
 @import "./interactions.css";
 @import "./banner-icons-accessibility.css";
+@import "./layout.css";

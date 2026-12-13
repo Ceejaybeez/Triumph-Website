@@ -2,14 +2,12 @@
    TABLET FOOTER - FIGMA DESIGN ADJUSTMENT
 ====================================== */
 
-@media (min-width: 601px) and (max-width: 900px) {
+@media (min-width: 601px) and (width < 901px) {
 
   /* MAIN FOOTER */
 
   .footer .footer-main {
     width: 100%;
-    min-height: 0;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0;
     background: #252525;
   }
@@ -136,17 +134,11 @@
   /* WHITE FOOTER SECTION */
 
   .footer .footer-white {
-    grid-column: 1 / -1;
 
-    display: grid;
-    grid-template-columns: 32% 35% 1fr;
     align-content: start;
 
     column-gap: 0;
     row-gap: 0;
-
-    min-height: 58.7vw;
-    padding: 6vw 5.8% 10vw;
 
     background: #fff;
   }
@@ -222,18 +214,7 @@
 
   .footer .footer-bottom {
     width: 100%;
-    min-height: 24vw !important;
 
-    padding: 5.5vw 4.8% 4.5vw !important;
-
-    display: grid !important;
-    grid-template-columns: 1fr auto !important;
-
-    grid-template-areas:
-      "brand links"
-      "disclaimer disclaimer" !important;
-
-    align-items: start;
     justify-items: stretch !important;
 
     row-gap: 5.5vw !important;
@@ -292,7 +273,7 @@
 
 /* TABLET SOCIAL MEDIA HOVER ANIMATION */
 
-@media (min-width: 601px) and (max-width: 900px)
+@media (min-width: 601px) and (width < 901px)
        and (hover: hover) and (pointer: fine) {
 
   .footer .footer-white .socials a:hover {
@@ -308,11 +289,10 @@
 
 }
 
-@media (min-width: 601px) and (max-width: 900px) {
+@media (min-width: 601px) and (width < 901px) {
 
   .footer .footer-white .socials a:active {
     transform: scale(0.92);
   }
 
 }
-

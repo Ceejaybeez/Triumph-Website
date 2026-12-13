@@ -5,20 +5,6 @@
 .footer .footer-bottom {
   width: 100%;
 
-  min-height: 13.2vw !important;
-
-  padding: 1.6vw 6.5% 2.5vw !important;
-
-  display: grid;
-
-  grid-template-columns: 1fr auto;
-
-  grid-template-areas:
-    "brand links"
-    "disclaimer disclaimer";
-
-  align-items: start;
-
   row-gap: 4vw !important;
 
   background: #252525;
@@ -118,11 +104,7 @@
 
 /* TABLET */
 
-@media (min-width: 601px) and (max-width: 900px) {
-
-  .reviews.section-wrap {
-    padding: 30px 5%;
-  }
+@media (min-width: 601px) and (width < 901px) {
 
   .reviews .section-heading {
     margin-bottom: 25px;
@@ -150,30 +132,12 @@
     gap: 7px;
   }
 
-  .newsletter {
-    min-height: 150px;
-
-    padding: 30px 5%;
-
-    grid-template-columns: 1fr 2fr;
-
-    gap: 20px;
-  }
-
-  .newsletter form {
-    gap: 15px;
-  }
-
   .newsletter input {
     padding: 8px 10px;
   }
 
   .newsletter button {
     height: 35px;
-  }
-
-  .footer .footer-main {
-    grid-template-columns: 1fr 1fr;
   }
 
   .footer-dealer,
@@ -187,12 +151,6 @@
 
   .hours p span {
     min-width: 110px;
-  }
-
-  .footer-white {
-    grid-column: 1 / -1;
-
-    padding: 30px 25px;
   }
 
   .footer-white .socials {
@@ -211,11 +169,7 @@
 
 /* MOBILE */
 
-@media (max-width: 600px) {
-
-  .reviews.section-wrap {
-    padding: 30px 20px;
-  }
+@media (width < 601px) {
 
   .reviews .section-heading {
     margin-bottom: 25px;
@@ -252,22 +206,8 @@
     font-size: 11px;
   }
 
-  .newsletter {
-    min-height: 0;
-
-    padding: 30px 20px;
-
-    grid-template-columns: 1fr;
-
-    gap: 20px;
-  }
-
   .newsletter h2 {
     font-size: 28px;
-  }
-
-  .newsletter form {
-    gap: 10px;
   }
 
   .newsletter input {
@@ -286,10 +226,6 @@
     grid-column: 1;
 
     margin: 0;
-  }
-
-  .footer .footer-main {
-    grid-template-columns: 1fr;
   }
 
   .footer-dealer,
@@ -345,11 +281,6 @@
   }
 
   .footer-white {
-    grid-column: auto;
-
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    padding: 30px 25px;
 
     gap: 25px 15px;
   }
@@ -373,14 +304,6 @@
   }
 
   .footer .footer-bottom {
-    padding: 25px 20px !important;
-
-    grid-template-columns: 1fr;
-
-    grid-template-areas:
-      "brand"
-      "links"
-      "disclaimer";
 
     justify-items: center;
 
@@ -408,7 +331,7 @@
 
 /* SMALL MOBILE */
 
-@media (max-width: 360px) {
+@media (width < 361px) {
 
   .review-grid {
     grid-template-columns: 1fr;

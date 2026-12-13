@@ -7,7 +7,6 @@
   max-width: none;
 
   margin: 0;
-  padding: 2.2vw 6.7% 3.2vw;
 
   font-family: "Work Sans", sans-serif;
 }
@@ -231,15 +230,6 @@
   position: relative;
 
   width: 100%;
-  min-height: 15.7vw;
-
-  padding: 3vw 6.7%;
-
-  display: grid;
-  grid-template-columns: 23% minmax(0, 1fr);
-  align-items: center;
-
-  gap: 3vw;
 
   color: #fff;
   background: var(--red);
@@ -261,9 +251,7 @@
   width: 100%;
 
   display: flex;
-  align-items: flex-end;
 
-  gap: 3.7vw;
 }
 
 .newsletter input {
@@ -343,4 +331,3 @@
   font-size: 12px;
   color: #fff;
 }
-

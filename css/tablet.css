@@ -3,21 +3,13 @@
    601px - 900px
 ======================================== */
 
-.review-tablet-dots {
-  display: none;
-}
-
-@media (min-width: 601px) and (max-width: 900px) {
+@media (min-width: 601px) and (width < 901px) {
 
   /* HEADER */
 
   .topbar {
-    height: 83px;
-    padding: 10px 5.6%;
-    gap: 15px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
   }
 
   .topbar .brand {
@@ -33,7 +25,6 @@
   }
 
   .top-contact {
-    display: flex;
     width: 60%;
     max-width: 60%;
     gap: 5px;
@@ -91,55 +82,16 @@
   /* BLACK NAVIGATION BAR */
 
   .navbar {
-    position: relative;
-    top: auto;
-    left: auto;
     width: 100%;
-    height: 30px;
-    min-height: 30px;
-    padding: 0 5.6%;
     display: flex;
-    justify-content: flex-end;
     align-items: center;
-    background: #252525;
-    z-index: 40;
-  }
-
-  .navbar .home-link {
-    display: none;
   }
 
   .navbar .menu-toggle {
-    display: flex;
     align-items: center;
     justify-content: center;
-    width: 25px;
-    height: 30px;
-    padding: 0;
-    border: none;
-    background: transparent;
-    color: #fff;
-    font-size: 16px;
     cursor: pointer;
     box-shadow: none;
-  }
-
-  .navbar .nav-links {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    width: 100%;
-    flex-direction: column;
-    align-items: stretch;
-    background: #252525;
-    padding: 10px 5.6%;
-    box-shadow: 0 8px 15px rgba(0,0,0,.2);
-  }
-
-  .navbar.menu-visible .nav-links {
-    display: flex;
   }
 
   .navbar .nav-links a {
@@ -154,15 +106,12 @@
   /* HERO SECTION */
 
   .hero {
-    min-height: 33.6vw;
     background-position: center, center;
     background-size: 100% 100%, cover;
   }
 
   .hero-content {
-    width: 89%;
     max-width: none;
-    padding: 30px 0;
   }
 
   .hero-content h2 {
@@ -174,14 +123,7 @@
     text-transform: none;
   }
 
-  .hero-subtitle {
-    display: none;
-  }
-
   .hero .search-form {
-    min-height: 38px;
-    padding: 5px 27px;
-    gap: 28px;
     border-radius: 0;
   }
 
@@ -201,9 +143,6 @@
 
   .hero-actions {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 8px;
-    margin-top: 9px;
   }
 
   .hero-actions .button {
@@ -223,11 +162,7 @@
   /* MOTORCYCLE CATEGORIES */
 
   .categories.section-wrap {
-    width: 89%;
-    padding: 20px 0 25px;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 20px;
-    row-gap: 25px;
   }
 
   .category img {
@@ -248,19 +183,10 @@
     text-decoration: none;
   }
 
-  .wide-placeholder {
-    display: none;
-  }
-
   /* PROMOTIONS AND EVENTS */
 
   .promotion {
-    min-height: 0;
-    margin: 6.6vw 0 12.4vw;
-    padding: 0 .6% 0 5.6%;
 
-    display: grid;
-    grid-template-columns: minmax(0, 44%) minmax(0, 56%);
     align-items: stretch;
     gap: 0;
   }
@@ -322,27 +248,17 @@
   /* QUICK ACTIONS */
 
   .quick-actions {
-    display: flex;
     width: 100%;
-    height: 21vw;
   }
 
   .quick-actions .quick-action {
     flex: 1;
-    width: 50%;
-    height: 21vw;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
   }
 
   /* FEATURED VEHICLES */
-
-  .featured.section-wrap {
-    width: 89%;
-    max-width: none;
-    padding: 28px 0 30px;
-  }
 
   .featured .section-heading {
     margin-bottom: 25px;
@@ -353,15 +269,6 @@
     font-weight: 600;
     line-height: 1.2;
     margin: 0;
-  }
-
-  .featured .vehicle-page {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .featured .vehicle-page .vehicle-card:nth-child(n/**/+4) {
-    display: none;
   }
 
   .featured .vehicle-card {
@@ -409,231 +316,11 @@
     gap: 20px;
   }
 
-  /* MEET OUR TEAM */
-
-  .team {
-    min-height: 24.6vw;
-    padding: 20px 5.8%;
-
-    display: grid;
-    grid-template-columns: minmax(0, 45%) minmax(0, 55%);
-    align-items: center;
-    gap: 0;
-
-    background: #252525;
-  }
-
-  .team-copy {
-    text-align: left;
-  }
-
-  .team-copy .eyebrow,
-  .team-copy h2 {
-    font-family: var(--body-font);
-    font-size: 25px;
-    font-weight: 700;
-    line-height: 1.2;
-    text-transform: none;
-    margin-bottom: 8px;
-  }
-
-  .team .button-light {
-    width: auto;
-    min-height: 33px;
-    padding: 8px 15px;
-    font-size: 11px;
-    font-weight: 600;
-    border-radius: 3px;
-    background: #fff;
-    color: #444;
-  }
-
-  .team-carousel {
-    width: 100%;
-    padding: 0 22px;
-    margin: 0;
-  }
-
-  .team-slides {
-    padding: 0;
-  }
-
-  .team-group {
-    gap: 10px;
-  }
-
-  .team-slide .avatar {
-    width: 100%;
-    max-width: 115px;
-    height: auto;
-    aspect-ratio: 1 / 1;
-  }
-
-  .team-slide .avatar-label {
-    font-size: 7px;
-  }
-
-  .team-slide .avatar img {
-    width: 50%;
-    height: auto;
-    object-fit: contain;
-  }
-
-  .team-carousel .team-arrow {
-    width: 13px;
-    height: 13px;
-    font-size: 12px;
-    top: calc((100% - 30px) / 2);
-  }
-
-  .team-carousel .team-prev {
-    left: 0;
-  }
-
-  .team-carousel .team-next {
-    right: 0;
-  }
-
-  .team-carousel-dots {
-    margin-top: 20px;
-    gap: 15px;
-  }
-
-  /* TRIUMPH OF ANYTOWN */
-
-  .story-panel.story-one {
-    min-height: 47.3vw;
-    padding: 4vw 5.8%;
-
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-
-    background-position: center, center;
-    background-size: 100% 100%, cover;
-  }
-
-  .story-one .story-content {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0;
-
-    align-items: flex-end;
-    text-align: right;
-    background: transparent;
-  }
-
-  .story-one .brand-inverse {
-    font-size: 16px;
-    font-weight: 400;
-    gap: 10px;
-    margin-bottom: 25px;
-  }
-
-  .story-one .brand-inverse .brand-mark,
-  .story-one .brand-inverse .dealer-logo {
-    width: 33px !important;
-    height: 28px !important;
-  }
-
-  .story-one .story-content h2 {
-    font-size: 18px;
-    font-weight: 700;
-    line-height: 1.2;
-    margin-bottom: 18px;
-  }
-
-  .story-one .story-content p {
-    font-size: 11px;
-    font-weight: 400;
-    line-height: 1.5;
-    margin: 0;
-
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 7;
-    overflow: hidden;
-  }
-
-  .story-one .text-link {
-    width: 32%;
-    min-width: 150px;
-    margin-top: 25px;
-    padding-bottom: 7px;
-    font-size: 16px;
-    font-weight: 400;
-  }
-
-  /* THE STORY */
-
-  .story-panel.story-two {
-    min-height: 47vw;
-    padding: 5vw 5.6%;
-
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-
-    background-position: center, center;
-    background-size: 100% 100%, cover;
-  }
-
-  .story-two .story-content {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0;
-
-    align-items: flex-start;
-    text-align: left;
-    background: transparent;
-  }
-
-  .story-two .brand-inverse {
-    font-size: 16px;
-    font-weight: 400;
-    gap: 10px;
-    margin-bottom: 35px;
-  }
-
-  .story-two .brand-inverse .brand-mark,
-  .story-two .brand-inverse .dealer-logo {
-    width: 33px !important;
-    height: 28px !important;
-  }
-
-  .story-two .story-content h2 {
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.2;
-    text-transform: none;
-    margin-bottom: 18px;
-  }
-
-  .story-two .story-content p {
-    width: 100%;
-    font-size: 11px;
-    font-weight: 400;
-    line-height: 1.5;
-    margin: 0;
-  }
-
-  .story-two .text-link {
-    width: 32%;
-    min-width: 150px;
-    margin-top: 50px;
-    padding-bottom: 7px;
-    font-size: 16px;
-    font-weight: 400;
-  }
-
   /* FEATURED REVIEWS */
 
   .reviews.section-wrap {
     width: 100%;
     max-width: none;
-    padding: 20px 5.8% 18px;
   }
 
   .reviews .section-heading {
@@ -653,8 +340,6 @@
   }
 
   .review-carousel .review-grid {
-    --visible-reviews: 3;
-    --review-gap: 13px;
 
     display: flex;
     align-items: flex-start;
@@ -725,7 +410,6 @@
   /* TABLET REVIEW DOTS */
 
   .review-tablet-dots {
-    display: flex;
     justify-content: center;
     align-items: center;
     gap: 14px;
@@ -768,14 +452,8 @@
   /* NEWSLETTER */
 
   .newsletter {
-    min-height: 22.3vw;
-    padding: 35px 5.8%;
 
-    display: grid;
-    grid-template-columns: 1fr;
     align-content: center;
-    align-items: center;
-    gap: 10px;
 
     background: var(--red);
   }
@@ -797,8 +475,6 @@
 
   .newsletter form {
     display: flex;
-    align-items: flex-end;
-    gap: 13px;
     width: 100%;
   }
 
